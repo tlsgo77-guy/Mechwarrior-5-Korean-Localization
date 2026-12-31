@@ -1,0 +1,40 @@
+{"en": "Precentor Martial", "from": ["군사 프리센터", "프리센터 마셜", "프리센터 마샬"], "to": "군사 선창자", "why": "most rows of the table"}
+{"en": "Captain-General", "from": ["총사령관", "총대장", "대장군"], "to": "최고사령관", "why": "most rows of the table"}
+{"en": "Kanrei", "from": ["군지간레이", "군사총감", "간레이"], "to": "관령", "why": "most rows of the table"}
+{"en": "Order of the Five Pillars|\\bO5P\\b", "from": ["오대훈장", "오주회"], "to": "다섯 기둥 결사", "why": "an order (society), not a medal; the form of the name row"}
+{"en": "Magnusson", "from": ["매그너슨", "매그누슨"], "to": "마그누손", "why": "most rows of the table"}
+{"en": "McCarron", "from": ["맥캐런", "매캐런"], "to": "맥카론", "why": "most rows of the table"}
+{"en": "Hatchetm[ae]n", "from": ["해쳇맨", "해치트맨", "해치맨", "손도끼병"], "to": "해챗맨", "why": "the name of the 'Mech in the table"}
+{"en": "G[oö]tterd[aä]mmerung", "from": ["괴터데머룽", "고터다메룽"], "to": "고트다머룽", "why": "most rows of the table"}
+{"en": "Fusiliers", "from": ["퓨질리어스", "소총병대"], "to": "퓨질리어", "why": "most rows of the table"}
+{"en": "Free Worlds League", "from": ["자유행성연대", "자유 행성 연맹", "자유행성연맹", "자유 세계 연맹", "자유세계연맹"], "to": "자유 행성 연대", "why": "glossary"}
+{"en": "Federated Suns", "from": ["항성합중국", "연방 태양", "항성 연방"], "to": "항성 합중국", "why": "glossary"}
+{"en": "Federated Commonwealth", "from": ["연방공화국"], "to": "연방 공화국", "why": "glossary"}
+{"en": "Inner Sphere", "from": ["이너 스피어"], "to": "이너스피어", "why": "glossary"}
+{"en": "[Hh]eat [Ss]ink", "from": ["히트싱크"], "to": "히트 싱크", "why": "glossary"}
+{"en": "C-[Bb]ill", "from": ["C빌", "C 빌", "씨빌"], "to": "C-빌", "why": "glossary"}
+{"en": "MechWarrior", "from": ["멕 워리어", "메크워리어", "메크 워리어"], "to": "멕워리어", "why": "glossary"}
+{"en": "[Ll]ancemate", "from": ["랜스 메이트"], "to": "랜스메이트", "why": "glossary"}
+{"en": "First Prince", "from": ["제1대공"], "to": "제1 대공", "why": "most rows of the table"}
+{"en": "Liao", "from": ["리아오"], "to": "랴오", "why": "glossary"}
+{"en": "[Dd]rop[Ss]hip", "from": ["드랍쉽", "드롭쉽", "드롭십", "드랍십"], "to": "강습상륙함", "why": "glossary"}
+{"en": "[Jj]ump[Ss]hip", "from": ["점프쉽", "점프십"], "to": "도약선", "why": "glossary"}
+{"en": "Tigress", "from": ["타이그리스", "타이그레스", "티그리스"], "to": "티그레스", "why": "most rows of the table"}
+{"en": "Bounty Hunter", "from": ["바운티 헌터"], "to": "현상금 사냥꾼", "why": "most rows of the table"}
+{"en": "Arcturan Guard", "from": ["아크투러스 근위대", "아크투루스 근위대", "아크투란 경비대", "악투란 경비대", "아크투란 가드"], "to": "아크투란 근위대", "why": "one name for the unit; Arcturan is 아크투란 in most rows"}
+{"en": "Arcturan", "from": ["악투란"], "to": "아크투란", "why": "most rows of the table"}
+{"en": "Arcturus", "from": ["아크투러스", "악튜러스", "아르크투루스"], "to": "아크투루스", "why": "most rows of the table"}
+{"en": "Tikonov", "from": ["티코노브"], "to": "티코노프", "why": "most rows of the table"}
+{"en": "St\\. Ives", "from": ["성 아이브스", "세인트 이브스", "세인트아이브스"], "to": "세인트 아이브스", "why": "most rows of the table"}
+{"en": "Sun-Tzu", "from": ["순쯔"], "to": "쑨쯔", "why": "most rows of the table"}
+{"en": "Oberon Confederation", "from": ["오베론 연방", "오베론 연맹"], "to": "오베론 연합", "why": "most rows of the table"}
+{"en": "Mercenary Review Board", "from": ["용병심사위원회", "용병 검토 위원회", "용병 심의 위원회", "용병평의회"], "to": "용병 심사 위원회", "why": "most rows of the table"}
+{"en": "[Nn]av ?[Pp]oint|\\bNav\\b", "from": ["내비 포인트", "네비 포인트", "네비포인트", "항법 지점"], "to": "내비포인트", "why": "most rows of the table"}
+{"en": "Kell Hounds", "from": ["켈 하운즈"], "to": "켈 하운드", "why": "one form"}
+{"en": "Cavaliers", "from": ["캐벌리어스", "캐벌리어"], "to": "카발리어스", "why": "most rows of the table"}
+{"en": "Nik.s Cavaliers", "from": ["닉의 기병대", "니크의 기병대", "닉의 카발리어스"], "to": "니크의 카발리어스", "why": "the name of the player's company in most rows (21 of 32) and in the row that is the name itself"}
+{"en": "rejoined the Cavaliers|his Cavaliers happened", "from": ["기병대"], "to": "카발리어스", "why": "the two rows where the Cavaliers alone were written 기병대; narrow on purpose, 기병대 is also other units"}
+{"en": "Wolf.s Dragoons", "from": ["울프 용기병단", "울프의 드라군"], "to": "울프 용기병대", "why": "most rows of the table"}
+{"en": "Gr[ae]y Death Legion", "from": ["그레이 데스 리전"], "to": "그레이 데스 군단", "why": "most rows of the table"}
+{"en": "Eridani Light Horse", "from": ["에리다니 경마대", "에리다니 라이트 호스"], "to": "에리다니 경기병대", "why": "most rows of the table"}
+{"en": "Chaos March", "from": ["카오스 변경 우주"], "to": "카오스 마치", "why": "a March is a region of a state, not the Periphery; most rows of the table"}

@@ -1,0 +1,8 @@
+# byte-exact data: rows contain \r\n inside JSON strings, the files themselves keep LF
+*.jsonl -text
+*.tsv -text
+mod/*.json text eol=lf
+launcher/** text eol=lf
+tools/*.py text eol=lf
+# last, so that no rule above turns a font file into text
+*.ttf binary

@@ -1,0 +1,1 @@
+{"ns": "StarSystem_StringTable", "key_re": "^StarSystem_.*_Name$", "why": "Star system and planet names: about 2,800 rows, a large share of them broken machine transliterations (Bismarck -> 비즈마, Wildwood -> 아이르드우). Shown with the game's English names instead."}

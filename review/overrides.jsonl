@@ -1,0 +1,49 @@
+{"id": 19433, "action": "accept", "why": "a headline; the short text is the whole row"}
+{"id": 24816, "action": "accept", "why": "a label; the short text is the whole row"}
+{"id": 19029, "action": "accept", "why": "the added last line is in the English"}
+{"id": 23013, "action": "accept", "sub": [["라그나르 마그누손 캡틴이", "라그나르 마그누손 대위가"]], "why": "captured, not killed, in the setting; Kaptain is the rank of captain"}
+{"id": 29001, "action": "accept", "why": "Federated Commonality is the Federated Commonwealth"}
+{"id": 94, "action": "accept", "why": "June is a planet here, not the month"}
+{"id": 790, "action": "accept", "why": "card table line"}
+{"id": 4552, "action": "accept", "why": "the key is the report after a move order"}
+{"id": 7798, "action": "accept", "why": "bogies are unknown contacts"}
+{"id": 10418, "action": "accept", "why": "Oi is a call, not a word to transliterate"}
+{"id": 10524, "action": "accept", "why": "idiom"}
+{"id": 10789, "action": "accept", "sub": [["쇳덩이 머리 한복판", "쇳덩이 한복판"]], "why": "idiom; the head is not in the English"}
+{"id": 10966, "action": "accept", "why": "a line for a destroyed part"}
+{"id": 11242, "action": "accept", "why": "a line for a destroyed part"}
+{"id": 11680, "action": "accept", "sub": [["다섯 기둥의", "다섯 기둥 결사의"]], "why": "name as in the rest of the table"}
+{"id": 11903, "action": "accept", "why": "idiom, the speaker means herself"}
+{"id": 11922, "action": "accept", "why": "idiom"}
+{"id": 12918, "action": "accept", "why": "spelling of the other rows"}
+{"id": 17326, "action": "accept", "sub": [["제7연대가", "제7부대가"]], "why": "the size of the unit is not given"}
+{"id": 17769, "action": "accept", "why": "a patient who does not follow orders"}
+{"id": 18418, "action": "use", "ko": "교관 임무", "why": "cadre duty is a training contract"}
+{"id": 18441, "action": "accept", "why": "game mode"}
+{"id": 18647, "action": "accept", "why": "not a charity organisation"}
+{"id": 18648, "action": "accept", "why": "not a charity organisation"}
+{"id": 18829, "action": "accept", "why": "rank as in the other rows"}
+{"id": 18981, "action": "accept", "why": "a March is a region of a state, not the Periphery"}
+{"id": 19050, "action": "accept", "sub": [["엄지를", "섬을"], ["엄지", "섬"]], "why": "Thumb stays as the table has it everywhere; the other corrections are applied"}
+{"id": 19744, "action": "use", "ko": "강화 인간을 지켜라", "why": "the Enhanced are people"}
+{"id": 26430, "action": "use", "ko": "퀘스트: 강화 인간을 지켜라", "why": "the Enhanced are people"}
+{"id": 20907, "action": "accept", "why": "an order to board, no name is asked for"}
+{"id": 20920, "action": "accept", "why": "an action label"}
+{"id": 20921, "action": "accept", "why": "an action label"}
+{"id": 21463, "action": "use", "ko": "MAC이 포트 부르고뉴를 두 번째로 초토화한 뒤, 여우의 이빨이 멘케를 맹공", "why": "Menke is a planet that is attacked"}
+{"id": 21552, "action": "accept", "why": "read in full"}
+{"id": 22370, "action": "accept", "why": "no helicopter in the English"}
+{"id": 23254, "action": "accept", "why": "as the other row"}
+{"id": 23825, "action": "accept", "why": "a factory wing"}
+{"id": 24806, "action": "accept", "why": "the paper doll is the damage diagram"}
+{"id": 25336, "action": "accept", "why": "status word"}
+{"id": 25384, "action": "accept", "why": "not applicable"}
+{"id": 25572, "action": "accept", "why": "an objective, not a report"}
+{"id": 26034, "action": "use", "ko": "싸움 걸기", "why": "idiom"}
+{"id": 27370, "action": "accept", "why": "seeking means wanted"}
+{"id": 27371, "action": "accept", "why": "seeking means wanted"}
+{"id": 27372, "action": "accept", "why": "seeking means wanted"}
+{"id": 29223, "action": "accept", "why": "the current text is a broken word"}
+{"id": 29659, "action": "use", "ko": "레이더를 피해서", "why": "idiom"}
+{"id": 30322, "action": "use", "ko": "잘했어요, 코스를 완료했어요", "why": "one speech level"}
+{"id": 30592, "action": "accept", "why": "the memory core of the next row"}

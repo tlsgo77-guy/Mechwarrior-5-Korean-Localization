@@ -1,0 +1,22 @@
+{
+   "displayName": "MW5-KR Korean",
+   "version": "1.0.0",
+   "buildNumber": 1,
+   "description": "Korean text table and Hangul fonts for MechWarrior 5: Mercenaries.\r\nBuilt by MechWarrior5-KR from the community translation (github.com/angel606k/Mechwarrior-5-Korean-Localization) with corrections.\r\nTurned on and off by MW5KRLauncher.exe.",
+   "author": "MechWarrior5-KR",
+   "authorURL": "https://github.com/angel606k/Mechwarrior-5-Korean-Localization",
+   "defaultLoadOrder": 0,
+   "gameVersion": "1.16.405",
+   "manifest": [
+      "/Game/UI/Font/Futura/Futura_Book.uasset",
+      "/Game/UI/Font/Futura/Futura_Heavy.uasset",
+      "/Game/UI/Font/Futura/Futura_Medium.uasset",
+      "/Game/UI/Font/Roboto/Roboto-Black.uasset",
+      "/Game/UI/Font/Roboto/Roboto-Regular.uasset",
+      "/Game/UI/Font/Roboto_Condensed/RobotoCondensed-Bold.uasset",
+      "/Game/UI/Font/Roboto_Condensed/RobotoCondensed-Regular.uasset"
+   ],
+   "steamPublishedFileId": 0,
+   "steamLastSubmittedBuildNumber": 0,
+   "steamModVisibility": "Private"
+}

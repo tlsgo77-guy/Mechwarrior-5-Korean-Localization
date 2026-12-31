@@ -1,0 +1,170 @@
+{"id": 13515, "sev": "minor", "type": "term", "why": "lancemate 는 용어집상 '랜스메이트(랜스원)'인데 '랜스 동료'", "fix": "올레스코의 랜스원 1"}
+{"id": 13516, "sev": "minor", "type": "term", "why": "lancemate 는 용어집상 '랜스메이트(랜스원)'인데 '랜스 동료'", "fix": "올레스코의 랜스원 2"}
+{"id": 13517, "sev": "minor", "type": "term", "why": "lancemate 는 용어집상 '랜스메이트(랜스원)'인데 '랜스 동료'", "fix": "올레스코의 랜스원 3"}
+{"id": 13547, "sev": "minor", "type": "term", "why": "Word of Blake 는 용어집상 '워드 오브 블레이크'", "fix": "워드 오브 블레이크 대표"}
+{"id": 13553, "sev": "minor", "type": "meaning", "why": "{FactionName} Origins 는 파일럿의 출신 특성 이름인데 '~의 기원'은 세력의 기원이라는 뜻이 됨", "fix": "{FactionName} 출신"}
+{"id": 13815, "sev": "major", "type": "meaning", "why": "Light Horse 는 경기병대인데 '경마대'(경마 팀)로 번역. 다른 행(20945)은 '경기병대'", "fix": "에리다니 경기병대"}
+{"id": 13836, "sev": "major", "type": "meaning", "why": "라이벌 용병단의 숙련 등급 Green(신참)을 색깔 '녹색'으로 번역", "fix": "신참"}
+{"id": 13840, "sev": "minor", "type": "style", "why": "'{name}은(는) 그가 타고난 …'처럼 주어가 겹쳐 비문", "fix": "신경질적이고 위험을 감수하기를 마다하지 않는 {name}은(는) 타고난 진정한 멕워리어의 재능이 없었다면 오래 전에 죽었을 겁니다."}
+{"id": 13841, "sev": "major", "type": "meaning", "why": "'스스로를 영웅쯤으로 여기는데 그건 늘 위험한 일'인데 '항상 위험을 무릅쓰는 영웅이라 자부'로 뜻이 바뀜", "fix": "그는 자신을 영웅쯤으로 여기는데, 이는 언제나 위험한 일입니다. 그래도 여기까지 온 것을 보면 그에게는 뭔가 특별한 것이 있을지도 모릅니다."}
+{"id": 13843, "sev": "major", "type": "meaning", "why": "남성 파일럿 문장인데 '그녀의'로 시작. counterparts 는 '상대'가 아니라 '동료 파일럿'", "fix": "동료들 중 상당수는 그가 지루하고 예상하기 쉬운 사람이라고 말하지만, 예측 가능한 그의 성격은 랜스에 안정감을 가져다 줍니다."}
+{"id": 13851, "sev": "minor", "type": "meaning", "why": "'마음을 짓누르기 시작했다'(현재 진행)인데 '짓눌렀습니다'로 시작의 뜻이 빠짐", "fix": "수많은 전투를 보아왔지만, 이제 전투의 공포가 그의 정신을 무겁게 짓누르기 시작했습니다."}
+{"id": 13854, "sev": "minor", "type": "style", "why": "'{name}은(는) 그녀가 타고난 …'처럼 주어가 겹쳐 비문", "fix": "신경질적이고 위험을 감수하기를 마다하지 않는 {name}은(는) 타고난 진정한 멕워리어의 재능이 없었다면 오래 전에 죽었을 겁니다."}
+{"id": 13855, "sev": "major", "type": "meaning", "why": "'스스로를 영웅쯤으로 여기는데 그건 늘 위험한 일'인데 '항상 위험을 무릅쓰는 영웅이라 자부'로 뜻이 바뀜", "fix": "그녀는 자신을 영웅쯤으로 여기는데, 이는 언제나 위험한 일입니다. 그래도 여기까지 온 것을 보면 그녀에게는 뭔가 특별한 것이 있을지도 모릅니다."}
+{"id": 13857, "sev": "minor", "type": "meaning", "why": "counterparts 는 '상대'가 아니라 '동료 파일럿'", "fix": "동료들 중 상당수는 그녀가 지루하고 예상하기 쉬운 사람이라고 말하지만, 예측 가능한 그녀의 성격은 랜스에 안정감을 가져다 줍니다."}
+{"id": 13865, "sev": "minor", "type": "meaning", "why": "'마음을 짓누르기 시작했다'(현재 진행)인데 '짓눌렀습니다'로 시작의 뜻이 빠짐", "fix": "수많은 전투를 보아왔지만, 이제 전투의 공포가 그녀의 정신을 무겁게 짓누르기 시작했습니다."}
+{"id": 13877, "sev": "minor", "type": "style", "why": "합니다체 설명문인데 끝이 '승리했다'", "fix": "최정예 배틀메크 파일럿인 그는 수많은 강적들과 맞서 싸워 왔으며, 그 모든 전투에서 승리했습니다."}
+{"id": 13884, "sev": "minor", "type": "typo", "why": "'빼앗아가 버린지는' 어미 오류", "fix": "그녀가 전투 중에 명경지수에 달한 것인지, 아니면 수년간의 경험이 그녀에게서 모든 감정의 불꽃을 빼앗아가 버린 것인지는 알 수 없습니다."}
+{"id": 13887, "sev": "minor", "type": "omission", "why": "'전설적인 멕워리어라는 영광'에서 legendary 가 빠짐", "fix": "그녀는 전설적인 멕워리어라는 영광 하나만을 위해 살아가고 있습니다. 그리고 그녀는 자신의 명성을 높이기 위해서라면 어떤 일도 마다하지 않을 것입니다."}
+{"id": 13899, "sev": "minor", "type": "typo", "why": "'매년마다'는 겹말, likely(아마)가 빠짐", "fix": "매년 수천 명의 파일럿들이 이너스피어에서의 성공을 위해 노력하며, 매년 수천 명의 실패자들이 생겨납니다. {name}은(는) 아마 그런 실패자들 중 하나가 될 것입니다."}
+{"id": 13902, "sev": "minor", "type": "typo", "why": "'살아남는데' 띄어쓰기 오류(살아남는 데)", "fix": "만약 그녀가 파일럿으로서 처음 몇 년 동안 살아남는 데 성공한다면 그녀는 약간의 명성을 얻기에는 충분할 정도의 실력을 쌓을 수 있을 겁니다."}
+{"id": 13904, "sev": "minor", "type": "style", "why": "'랜스원에 마땅한지'가 비문", "fix": "그녀가 오랫동안 함께할 만한 랜스원이 될지는 알 수 없으나, 최소한 괜찮은 총알받이가 되어 주긴 할 겁니다."}
+{"id": 13907, "sev": "minor", "type": "meaning", "why": "every little while 은 '이따금씩(주기적으로)'인데 '매 순간'. '것 뿐' 띄어쓰기 오류", "fix": "그녀는 자신을 영웅이라고 생각하지 않으며, 그렇게 되기를 원하지도 않습니다. {name}이(가) 원하는 것은 그저 때마다 적당한 급료를 받는 것뿐입니다."}
+{"id": 13915, "sev": "minor", "type": "typo", "why": "'살아남는데' 띄어쓰기 오류(살아남는 데)", "fix": "만약 그가 파일럿으로서 처음 몇 년 동안 살아남는 데 성공한다면 그는 약간의 명성을 얻기에는 충분할 정도의 실력을 쌓을 수 있을 겁니다."}
+{"id": 13917, "sev": "minor", "type": "style", "why": "'랜스원에 마땅한지'가 비문", "fix": "그가 오랫동안 함께할 만한 랜스원이 될지는 알 수 없으나, 최소한 괜찮은 총알받이가 되어 주긴 할 겁니다."}
+{"id": 13920, "sev": "minor", "type": "meaning", "why": "every little while 은 '이따금씩(주기적으로)'인데 '매 순간'. '것 뿐' 띄어쓰기 오류", "fix": "그는 자신을 영웅이라고 생각하지 않으며, 그렇게 되기를 원하지도 않습니다. {name}이(가) 원하는 것은 그저 때마다 적당한 급료를 받는 것뿐입니다."}
+{"id": 13922, "sev": "minor", "type": "meaning", "why": "'바로 그 태도 덕분에 찾는 사람이 많은 파일럿이 됐다'인데 '나름의 수요가 있는 법'이라는 일반론으로 바뀜", "fix": "그는 거친 성격을 가지고 있으며 그의 부주의함은 너무 자주 그를 위험으로 몰아넣었습니다. 하지만 뒷일을 신경쓰지 않는 바로 그 태도 덕분에 그는 찾는 곳이 많은 파일럿이 되었습니다."}
+{"id": 13925, "sev": "major", "type": "meaning", "why": "남성 파일럿 문장인데 '그녀의'로 시작. counterparts 는 '상대'가 아니라 '동료 파일럿'", "fix": "동료들 중 상당수는 그가 지루하고 예상하기 쉬운 사람이라고 말하지만, 예측 가능한 그의 성격은 랜스에 안정감을 가져다 줍니다."}
+{"id": 13934, "sev": "major", "type": "meaning", "why": "'헌신적인 전사지만 제 잇속만 챙긴다는 악평'인데 '특수 목적 전사라는 별명'으로 오역", "fix": "그는 헌신적인 전사이긴 하나 자기 잇속만 챙긴다는 좋지 않은 평판이 있습니다."}
+{"id": 13935, "sev": "minor", "type": "meaning", "why": "'바로 그 태도 덕분에 찾는 사람이 많은 파일럿이 됐다'인데 '나름의 수요가 있는 법'이라는 일반론으로 바뀜", "fix": "그녀는 거친 성격을 가지고 있으며 그녀의 부주의함은 너무 자주 그녀를 위험으로 몰아넣었습니다. 하지만 뒷일을 신경쓰지 않는 바로 그 태도 덕분에 그녀는 찾는 곳이 많은 파일럿이 되었습니다."}
+{"id": 13938, "sev": "minor", "type": "meaning", "why": "counterparts 는 '상대'가 아니라 '동료 파일럿'", "fix": "동료들 중 상당수는 그녀가 지루하고 예상하기 쉬운 사람이라고 말하지만, 예측 가능한 그녀의 성격은 랜스에 안정감을 가져다 줍니다."}
+{"id": 13946, "sev": "major", "type": "meaning", "why": "'헌신적인 전사지만 제 잇속만 챙긴다는 악평'인데 '특수 목적 전사라는 별명'으로 오역", "fix": "그녀는 헌신적인 전사이긴 하나 자기 잇속만 챙긴다는 좋지 않은 평판이 있습니다."}
+{"id": 13948, "sev": "minor", "type": "typo", "why": "'것 만으로도', '수 년' 띄어쓰기 오류", "fix": "지난 수년간 멕워리어로 활동해 온 그는 여기까지 온 것만으로도 행운이라고 여겨지고 있습니다."}
+{"id": 13961, "sev": "minor", "type": "typo", "why": "'것 만으로도', '수 년' 띄어쓰기 오류", "fix": "지난 수년간 멕워리어로 활동해 온 그녀는 여기까지 온 것만으로도 행운이라고 여겨지고 있습니다."}
+{"id": 13982, "sev": "minor", "type": "style", "why": "합니다체 설명문인데 끝이 '승리했다'", "fix": "최정예 배틀메크 파일럿인 그녀는 수많은 강적들과 맞서 싸워 왔으며, 그 모든 전투에서 승리했습니다."}
+{"id": 13988, "sev": "minor", "type": "meaning", "why": "'어떻게든 용병 경력을 시작하려 혼자 힘으로 애쓴다'인데 원문에 없는 '용병은 그녀의 선택인 만큼'으로 바뀜", "fix": "그녀는 어떻게든 용병 경력을 시작하고자 이 은하계에서 스스로의 힘으로 성공하려 노력하고 있습니다."}
+{"id": 13996, "sev": "minor", "type": "meaning", "why": "'전장에서 제대로 실전 시간을 쌓고 싶어 한다'인데 '치열한 전장을 기록'으로 오역", "fix": "풋내기 신참 {name}은(는) 전장에서 본격적으로 실전 경험을 쌓기를 고대하고 있습니다."}
+{"id": 14001, "sev": "minor", "type": "meaning", "why": "'어떻게든 용병 경력을 시작하려 혼자 힘으로 애쓴다'인데 원문에 없는 '용병은 그의 선택인 만큼'으로 바뀜", "fix": "그는 어떻게든 용병 경력을 시작하고자 이 은하계에서 스스로의 힘으로 성공하려 노력하고 있습니다."}
+{"id": 14011, "sev": "minor", "type": "typo", "why": "문장 끝이 마침표가 아니라 쉼표", "fix": "그는 대부분의 사람들이 살아 온 시간보다 더 많은 시간을 조종석 안에서 보냈습니다."}
+{"id": 14023, "sev": "minor", "type": "typo", "why": "'매년마다'는 겹말", "fix": "그는 해마다 꾸준히 자신의 실력을 성장시켜 나갔습니다."}
+{"id": 14024, "sev": "minor", "type": "typo", "why": "'(거의)다치지' 띄어쓰기 오류", "fix": "그는 몇 번이고 사선을 넘나들었지만 그럼에도 불구하고 (거의) 다치지 않고 살아남았습니다."}
+{"id": 14025, "sev": "minor", "type": "typo", "why": "문장 끝이 마침표가 아니라 쉼표", "fix": "그녀는 대부분의 사람들이 살아 온 시간보다 더 많은 시간을 조종석 안에서 보냈습니다."}
+{"id": 14036, "sev": "minor", "type": "typo", "why": "'매년마다'는 겹말", "fix": "그녀는 해마다 꾸준히 자신의 실력을 성장시켜 나갔습니다."}
+{"id": 14037, "sev": "minor", "type": "typo", "why": "'(거의)다치지' 띄어쓰기 오류", "fix": "그녀는 몇 번이고 사선을 넘나들었지만 그럼에도 불구하고 (거의) 다치지 않고 살아남았습니다."}
+{"id": 14038, "sev": "minor", "type": "term", "why": "일반명사 Asteroid Belt 를 음차함. 다른 행(17655)은 '소행성대'", "fix": "소행성대"}
+{"id": 14102, "sev": "minor", "type": "typo", "why": "Allerton 음차에서 ll 이 깨짐", "fix": "앨러턴"}
+{"id": 14114, "sev": "minor", "type": "typo", "why": "Alsek 의 l 이 '아르'로 깨짐", "fix": "알섹"}
+{"id": 14116, "sev": "minor", "type": "typo", "why": "Alta Vista 음차 깨짐", "fix": "알타 비스타"}
+{"id": 14145, "sev": "minor", "type": "typo", "why": "Anembo 음차 깨짐", "fix": "아넴보"}
+{"id": 14151, "sev": "minor", "type": "typo", "why": "Ankolika 음차 깨짐", "fix": "안콜리카"}
+{"id": 14159, "sev": "minor", "type": "typo", "why": "Apolakkia 음차 깨짐", "fix": "아폴라키아"}
+{"id": 14169, "sev": "minor", "type": "typo", "why": "Arganda 음차 깨짐", "fix": "아르간다"}
+{"id": 14175, "sev": "minor", "type": "typo", "why": "Arlington 음차 깨짐", "fix": "알링턴"}
+{"id": 14176, "sev": "minor", "type": "typo", "why": "Arluna 음차 깨짐", "fix": "알루나"}
+{"id": 14177, "sev": "minor", "type": "typo", "why": "Armaxa 음차 깨짐", "fix": "아르막사"}
+{"id": 14179, "sev": "major", "type": "typo", "why": "Arnaudville 음차가 알아볼 수 없게 깨짐", "fix": "아르노빌"}
+{"id": 14180, "sev": "major", "type": "typo", "why": "As Samik 의 s 가 빠져 '애 사미크'", "fix": "아스 사미크"}
+{"id": 14181, "sev": "minor", "type": "typo", "why": "Ascella 음차 깨짐", "fix": "아셀라"}
+{"id": 14182, "sev": "minor", "type": "typo", "why": "Asellus Australis 음차 깨짐", "fix": "아셀루스 아우스트랄리스"}
+{"id": 14183, "sev": "major", "type": "typo", "why": "Borealis 가 '보리애러'로 깨짐", "fix": "아셀루스 보레알리스"}
+{"id": 14185, "sev": "minor", "type": "typo", "why": "Ashburton 음차 깨짐", "fix": "애슈버턴"}
+{"id": 14186, "sev": "minor", "type": "typo", "why": "Ashio 음차 깨짐", "fix": "아시오"}
+{"id": 14187, "sev": "minor", "type": "typo", "why": "Ashkum 음차 깨짐", "fix": "애시컴"}
+{"id": 14188, "sev": "minor", "type": "typo", "why": "Ashley 음차 깨짐", "fix": "애슐리"}
+{"id": 14190, "sev": "minor", "type": "typo", "why": "Asta 음차 깨짐", "fix": "아스타"}
+{"id": 14191, "sev": "minor", "type": "typo", "why": "Astrokaszy 음차 깨짐", "fix": "아스트로카지"}
+{"id": 14193, "sev": "minor", "type": "typo", "why": "Athenry 음차 깨짐", "fix": "애선라이"}
+{"id": 14194, "sev": "minor", "type": "typo", "why": "Atocongo 음차 깨짐", "fix": "아토콩고"}
+{"id": 14198, "sev": "minor", "type": "typo", "why": "Atsugi 음차 깨짐", "fix": "아쓰기"}
+{"id": 14199, "sev": "major", "type": "typo", "why": "Atzenbrugg 음차가 알아볼 수 없게 깨짐", "fix": "아첸브루크"}
+{"id": 14200, "sev": "minor", "type": "typo", "why": "Aubisson 음차 깨짐", "fix": "오비송"}
+{"id": 14202, "sev": "minor", "type": "typo", "why": "Augusta 음차 깨짐", "fix": "오거스타"}
+{"id": 14203, "sev": "minor", "type": "typo", "why": "Augustine 음차 깨짐", "fix": "어거스틴"}
+{"id": 14204, "sev": "major", "type": "typo", "why": "Auldhouse 음차가 알아볼 수 없게 깨짐", "fix": "올드하우스"}
+{"id": 14208, "sev": "minor", "type": "typo", "why": "Avawatz 음차 깨짐", "fix": "아바와츠"}
+{"id": 14209, "sev": "minor", "type": "typo", "why": "Avellaneda 음차 깨짐", "fix": "아베야네다"}
+{"id": 14212, "sev": "minor", "type": "typo", "why": "Avon 음차 깨짐", "fix": "에이번"}
+{"id": 14213, "sev": "minor", "type": "typo", "why": "Awano 음차 깨짐", "fix": "아와노"}
+{"id": 14215, "sev": "minor", "type": "typo", "why": "Ayacucho 음차 깨짐", "fix": "아야쿠초"}
+{"id": 14216, "sev": "minor", "type": "typo", "why": "Aylmer 음차 깨짐", "fix": "에일머"}
+{"id": 14217, "sev": "minor", "type": "typo", "why": "Ayn Tarma 음차 깨짐", "fix": "아인 타르마"}
+{"id": 14218, "sev": "minor", "type": "typo", "why": "Azha 음차 깨짐", "fix": "아자"}
+{"id": 14220, "sev": "minor", "type": "typo", "why": "Babuyan 음차 깨짐", "fix": "바부얀"}
+{"id": 14221, "sev": "minor", "type": "typo", "why": "Baccalieu 음차 깨짐", "fix": "바칼리우"}
+{"id": 14222, "sev": "minor", "type": "typo", "why": "Bacum 음차 깨짐", "fix": "바쿰"}
+{"id": 14223, "sev": "major", "type": "typo", "why": "Bad News 가 '배 누'로 글자가 빠짐", "fix": "배드 뉴스"}
+{"id": 14224, "sev": "minor", "type": "typo", "why": "Bainsville 음차 깨짐", "fix": "베인스빌"}
+{"id": 14225, "sev": "minor", "type": "typo", "why": "Baker 는 '베이커'", "fix": "베이커 3"}
+{"id": 14226, "sev": "minor", "type": "typo", "why": "Baldur 의 끝 r 이 빠짐", "fix": "발두르"}
+{"id": 14227, "sev": "minor", "type": "typo", "why": "Baliggora 음차 깨짐", "fix": "발리고라"}
+{"id": 14228, "sev": "major", "type": "typo", "why": "Ballad 가 '배러'로 깨짐(Barras 와도 같은 표기)", "fix": "발라드"}
+{"id": 14229, "sev": "minor", "type": "typo", "why": "Ballalaba 음차 깨짐", "fix": "발랄라바"}
+{"id": 14230, "sev": "minor", "type": "typo", "why": "Ballynure 음차 깨짐", "fix": "밸리누어"}
+{"id": 14231, "sev": "minor", "type": "typo", "why": "Balsta 음차 깨짐", "fix": "발스타"}
+{"id": 14232, "sev": "minor", "type": "typo", "why": "Baltazar 의 끝 r 이 빠짐", "fix": "발타자르"}
+{"id": 14233, "sev": "minor", "type": "typo", "why": "Ban Na San 음차 깨짐", "fix": "반 나 산"}
+{"id": 14234, "sev": "minor", "type": "typo", "why": "Bandora 음차 깨짐", "fix": "반도라"}
+{"id": 14237, "sev": "minor", "type": "typo", "why": "Baranda 음차 깨짐", "fix": "바란다"}
+{"id": 14238, "sev": "minor", "type": "typo", "why": "Barlaston 음차 깨짐", "fix": "발라스턴"}
+{"id": 14239, "sev": "major", "type": "typo", "why": "Barlow's End 가 '바르로'에 엔'으로 깨짐", "fix": "발로스 엔드"}
+{"id": 14240, "sev": "major", "type": "typo", "why": "Barlow's Folly 가 '바르로'에 파리'로 깨짐", "fix": "발로스 폴리"}
+{"id": 14241, "sev": "major", "type": "typo", "why": "Barras 가 '배러'로 깨짐", "fix": "바라스"}
+{"id": 14242, "sev": "minor", "type": "typo", "why": "Barstow 음차 깨짐", "fix": "바스토"}
+{"id": 14243, "sev": "minor", "type": "typo", "why": "Baruun Urt 음차 깨짐", "fix": "바룬 우르트"}
+{"id": 14244, "sev": "minor", "type": "typo", "why": "Baryshevo 음차 깨짐", "fix": "바리셰보"}
+{"id": 14245, "sev": "major", "type": "typo", "why": "Basalt 의 끝소리가 빠져 '버솔'", "fix": "버솔트"}
+{"id": 14246, "sev": "minor", "type": "typo", "why": "Basantapur 음차 깨짐", "fix": "바산타푸르"}
+{"id": 14247, "sev": "minor", "type": "typo", "why": "Basiliano 음차 깨짐", "fix": "바실리아노"}
+{"id": 14248, "sev": "major", "type": "typo", "why": "Bass 가 '배'로 글자가 빠짐", "fix": "배스"}
+{"id": 14249, "sev": "major", "type": "typo", "why": "Bassfield 음차가 알아볼 수 없게 깨짐", "fix": "배스필드"}
+{"id": 14250, "sev": "minor", "type": "typo", "why": "Bastian 음차 깨짐", "fix": "배스천"}
+{"id": 14252, "sev": "minor", "type": "typo", "why": "Batajnica 음차 깨짐", "fix": "바타이니차"}
+{"id": 14253, "sev": "minor", "type": "typo", "why": "Batavia 음차 깨짐", "fix": "바타비아"}
+{"id": 14254, "sev": "minor", "type": "typo", "why": "Baxley 음차 깨짐", "fix": "백슬리"}
+{"id": 14256, "sev": "minor", "type": "typo", "why": "Bayindir 음차 깨짐", "fix": "바인디르"}
+{"id": 14257, "sev": "minor", "type": "typo", "why": "Beaumont 의 끝 t 가 빠짐", "fix": "보몬트"}
+{"id": 14258, "sev": "minor", "type": "typo", "why": "Bedeque 음차 깨짐", "fix": "베덱"}
+{"id": 14260, "sev": "major", "type": "typo", "why": "Beenleigh 음차가 알아볼 수 없게 깨짐", "fix": "빈리"}
+{"id": 14262, "sev": "major", "type": "typo", "why": "Belaire 가 '버레'로 글자가 빠짐", "fix": "벨에어"}
+{"id": 14264, "sev": "major", "type": "typo", "why": "Bella 가 '베러'로 깨짐", "fix": "벨라"}
+{"id": 14265, "sev": "minor", "type": "typo", "why": "Belladonna 음차 깨짐", "fix": "벨라돈나"}
+{"id": 14266, "sev": "minor", "type": "typo", "why": "Bellatrix 음차 깨짐", "fix": "벨라트릭스"}
+{"id": 14267, "sev": "major", "type": "typo", "why": "Belle Isle 의 끝소리가 빠져 '벨 아이'", "fix": "벨 아일"}
+{"id": 14268, "sev": "minor", "type": "typo", "why": "Bellevue 음차 깨짐", "fix": "벨뷰"}
+{"id": 14269, "sev": "minor", "type": "typo", "why": "Benedict 의 끝소리가 빠짐", "fix": "베네딕트"}
+{"id": 14270, "sev": "minor", "type": "typo", "why": "Benet 음차 깨짐", "fix": "베넷"}
+{"id": 14271, "sev": "minor", "type": "typo", "why": "Benfled 음차 깨짐", "fix": "벤플레드"}
+{"id": 14274, "sev": "minor", "type": "typo", "why": "Bentley 음차 깨짐", "fix": "벤틀리"}
+{"id": 14275, "sev": "minor", "type": "typo", "why": "Berenson 음차 깨짐", "fix": "베렌슨"}
+{"id": 14276, "sev": "major", "type": "typo", "why": "Bergman's Planet 이 '버그먼'에 프래넛'으로 깨짐", "fix": "버그먼스 플래닛"}
+{"id": 14278, "sev": "minor", "type": "typo", "why": "Bessarabia 음차 깨짐", "fix": "베사라비아"}
+{"id": 14279, "sev": "minor", "type": "typo", "why": "Beta Mensae 음차 깨짐", "fix": "베타 멘사이"}
+{"id": 14280, "sev": "minor", "type": "typo", "why": "Beta 는 '베타'", "fix": "베타"}
+{"id": 14282, "sev": "minor", "type": "typo", "why": "Beten Kaitos 음차 깨짐", "fix": "베텐 카이토스"}
+{"id": 14285, "sev": "minor", "type": "typo", "why": "Bettendorf 음차 깨짐", "fix": "베텐도르프"}
+{"id": 14288, "sev": "minor", "type": "typo", "why": "Biham 음차 깨짐", "fix": "비함"}
+{"id": 14289, "sev": "minor", "type": "typo", "why": "Biloela 음차 깨짐", "fix": "빌로엘라"}
+{"id": 14290, "sev": "minor", "type": "typo", "why": "Binyang 음차 깨짐", "fix": "빈양"}
+{"id": 14292, "sev": "minor", "type": "typo", "why": "Birmensdorf 음차 깨짐", "fix": "비르멘스도르프"}
+{"id": 14294, "sev": "major", "type": "typo", "why": "Bismarck 가 '비즈마'로 끝소리가 빠짐", "fix": "비스마르크"}
+{"id": 14296, "sev": "minor", "type": "typo", "why": "Biuque 음차 깨짐", "fix": "비우케"}
+{"id": 14297, "sev": "major", "type": "typo", "why": "Bjarred 음차가 알아볼 수 없게 깨짐", "fix": "비아레드"}
+{"id": 14298, "sev": "major", "type": "typo", "why": "Bjornlunda 음차가 알아볼 수 없게 깨짐", "fix": "비에른룬다"}
+{"id": 14299, "sev": "major", "type": "typo", "why": "Black Earth 가 '브랙 어'로 글자가 빠짐", "fix": "블랙 어스"}
+{"id": 14300, "sev": "minor", "type": "term", "why": "Blackjack 이 '브랙잭'. 번역표의 다른 곳은 '블랙잭'", "fix": "블랙잭"}
+{"id": 14301, "sev": "minor", "type": "typo", "why": "Blackstone 음차 깨짐", "fix": "블랙스톤"}
+{"id": 14302, "sev": "major", "type": "typo", "why": "Blair Atholl 음차가 알아볼 수 없게 깨짐", "fix": "블레어 애솔"}
+{"id": 14303, "sev": "major", "type": "typo", "why": "Blandinsville 음차가 알아볼 수 없게 깨짐", "fix": "블랜딘스빌"}
+{"id": 14304, "sev": "major", "type": "typo", "why": "Blantleff 음차가 알아볼 수 없게 깨짐", "fix": "블랜틀레프"}
+{"id": 14305, "sev": "major", "type": "typo", "why": "Blue Diamond 가 '브루 다이먼'으로 글자가 빠짐", "fix": "블루 다이아몬드"}
+{"id": 14306, "sev": "minor", "type": "typo", "why": "Blue Hole 음차 깨짐", "fix": "블루 홀"}
+{"id": 14307, "sev": "major", "type": "typo", "why": "Bluford 가 '브루퍼'로 끝소리가 빠짐", "fix": "블루퍼드"}
+{"id": 14308, "sev": "minor", "type": "typo", "why": "Blumenort 음차 깨짐", "fix": "블루메노르트"}
+{"id": 14309, "sev": "major", "type": "typo", "why": "Boardwalk 가 '보르드옥'으로 깨짐", "fix": "보드워크"}
+{"id": 14311, "sev": "major", "type": "typo", "why": "Bogard 가 '바거'로 깨짐", "fix": "보가드"}
+{"id": 14312, "sev": "minor", "type": "term", "why": "Bolan 이 '보런'. 다른 행(24689)은 '볼란'", "fix": "볼란"}
+{"id": 14313, "sev": "minor", "type": "typo", "why": "Bondurant 의 끝소리가 빠짐", "fix": "본듀런트"}
+{"id": 14315, "sev": "minor", "type": "typo", "why": "Bonneau 음차 깨짐", "fix": "보노"}
+{"id": 14316, "sev": "minor", "type": "typo", "why": "Boondock 음차 깨짐", "fix": "분독"}
+{"id": 14317, "sev": "minor", "type": "typo", "why": "Bora 음차 깨짐", "fix": "보라"}
+{"id": 14319, "sev": "minor", "type": "typo", "why": "Bordon 음차 깨짐", "fix": "보든"}
+{"id": 14320, "sev": "major", "type": "typo", "why": "Borgan's Rift 가 '보르가느'에 리'로 깨짐", "fix": "보건스 리프트"}
+{"id": 14321, "sev": "minor", "type": "typo", "why": "Borghese 음차 깨짐", "fix": "보르게세"}
+{"id": 14322, "sev": "major", "type": "typo", "why": "Botany Bay 가 '바터니 베'로 글자가 빠짐", "fix": "보터니 베이"}
+{"id": 14323, "sev": "major", "type": "typo", "why": "Bountiful Harvest 가 알아볼 수 없게 깨짐", "fix": "바운티풀 하비스트"}
+{"id": 14324, "sev": "minor", "type": "typo", "why": "Bowang 음차 깨짐", "fix": "보왕"}
+{"id": 14325, "sev": "minor", "type": "typo", "why": "Brailsford 음차에서 끝소리가 빠짐", "fix": "브레일스퍼드"}
+{"id": 14327, "sev": "minor", "type": "typo", "why": "Braunton 음차 깨짐", "fix": "브론턴"}
+{"id": 14328, "sev": "major", "type": "typo", "why": "Breed 가 '브리'로 끝소리가 빠짐", "fix": "브리드"}
+{"id": 14329, "sev": "minor", "type": "typo", "why": "Bremond 음차 깨짐", "fix": "브레몬드"}
+{"id": 14330, "sev": "minor", "type": "typo", "why": "Breukelen 음차 깨짐", "fix": "브뢰켈런"}

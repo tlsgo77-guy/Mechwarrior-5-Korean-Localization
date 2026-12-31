@@ -1,2 +1,11 @@
-# 빌드 폴더
-Build
+# build output
+/bin/
+/build/
+__pycache__/
+*.pyc
+# working data: text and files taken out of the game, test screenshots, settings backups
+/work/
+# reference copies of the community patch (its repository and its release zip); fetched again when needed
+/upstream/
+*.bak
+*.log
