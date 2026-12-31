@@ -1,5 +1,6 @@
 # Installs the Korean mod and the language launcher for MechWarrior 5: Mercenaries.
 #   powershell -ExecutionPolicy Bypass -File .\install.ps1 [-GameDir <folder>] [-NoBuild] [-NoShortcut] [-DryRun]
+# From a release package (no tools\ folder) the built mod and launcher in build\ and bin\ are installed as they are.
 # Nothing that Steam installed is changed. Added to the game folder: MW5KRLauncher.exe and
 # MW5Mercs\Mods\MW5KR\. Edited: MW5Mercs\Mods\modlist.json (the game's own mod list, one entry) and
 # LanguageCulture in the user's GameUserSettings.ini. uninstall.ps1 reverses it.
@@ -14,6 +15,8 @@ param(
 $ErrorActionPreference = 'Stop'
 $root = Split-Path -Parent $MyInvocation.MyCommand.Path
 . (Join-Path $root 'install-common.ps1')
+# a release package has no tools\ folder: it carries the built mod and launcher and installs them as they are
+if (-not (Test-Path (Join-Path $root 'tools\build_mod.py'))) { $NoBuild = $true }
 
 function Step($text) { Write-Host "[install] $text" }
 
@@ -79,6 +82,8 @@ $state = Read-State $statePath
 Step "mod -> $modDir"
 Copy-Item -LiteralPath $builtPak (Join-Path $modDir "Paks\$ModName.pak") -Force
 Copy-Item -LiteralPath (Join-Path $builtMod 'mod.json') (Join-Path $modDir 'mod.json') -Force
+$fontNotice = Join-Path $builtMod 'TheJamsil-LICENSE.txt'      # the font's terms of use stay next to the pak that holds the font
+if (Test-Path -LiteralPath $fontNotice) { Copy-Item -LiteralPath $fontNotice (Join-Path $modDir 'TheJamsil-LICENSE.txt') -Force }
 $version = (Get-Content -LiteralPath (Join-Path $root 'VERSION') -TotalCount 1).Trim()
 $commit = ''
 if (Test-Path (Join-Path $root '.git')) { try { $commit = (& git -C $root rev-parse --short HEAD 2>$null) } catch { } }

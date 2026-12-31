@@ -1,12 +1,12 @@
-{"en": "Precentor Martial", "from": ["군사 프리센터", "프리센터 마셜", "프리센터 마샬"], "to": "군사 선창자", "why": "most rows of the table"}
+{"en": "Precentor Martial", "from": ["군사 프리센터", "프리센터 마셜", "프리센터 마샬", "마샬 프리센터", "마셜 프리센터"], "to": "군사 선창자", "why": "most rows of the table"}
 {"en": "Captain-General", "from": ["총사령관", "총대장", "대장군"], "to": "최고사령관", "why": "most rows of the table"}
 {"en": "Kanrei", "from": ["군지간레이", "군사총감", "간레이"], "to": "관령", "why": "most rows of the table"}
 {"en": "Order of the Five Pillars|\\bO5P\\b", "from": ["오대훈장", "오주회"], "to": "다섯 기둥 결사", "why": "an order (society), not a medal; the form of the name row"}
 {"en": "Magnusson", "from": ["매그너슨", "매그누슨"], "to": "마그누손", "why": "most rows of the table"}
 {"en": "McCarron", "from": ["맥캐런", "매캐런"], "to": "맥카론", "why": "most rows of the table"}
-{"en": "Hatchetm[ae]n", "from": ["해쳇맨", "해치트맨", "해치맨", "손도끼병"], "to": "해챗맨", "why": "the name of the 'Mech in the table"}
+{"en": "Hatchetm[ae]n", "from": ["해쳇맨", "해치트맨", "해치맨", "손도끼병", "해칫맨"], "to": "해챗맨", "why": "the name of the 'Mech in the table"}
 {"en": "G[oö]tterd[aä]mmerung", "from": ["괴터데머룽", "고터다메룽"], "to": "고트다머룽", "why": "most rows of the table"}
-{"en": "Fusiliers", "from": ["퓨질리어스", "소총병대"], "to": "퓨질리어", "why": "most rows of the table"}
+{"en": "Fusiliers", "from": ["퓨질리어스", "소총병대", "푸질리어스", "푸질리어"], "to": "퓨질리어", "why": "most rows of the table"}
 {"en": "Free Worlds League", "from": ["자유행성연대", "자유 행성 연맹", "자유행성연맹", "자유 세계 연맹", "자유세계연맹"], "to": "자유 행성 연대", "why": "glossary"}
 {"en": "Federated Suns", "from": ["항성합중국", "연방 태양", "항성 연방"], "to": "항성 합중국", "why": "glossary"}
 {"en": "Federated Commonwealth", "from": ["연방공화국"], "to": "연방 공화국", "why": "glossary"}
@@ -15,26 +15,68 @@
 {"en": "C-[Bb]ill", "from": ["C빌", "C 빌", "씨빌"], "to": "C-빌", "why": "glossary"}
 {"en": "MechWarrior", "from": ["멕 워리어", "메크워리어", "메크 워리어"], "to": "멕워리어", "why": "glossary"}
 {"en": "[Ll]ancemate", "from": ["랜스 메이트"], "to": "랜스메이트", "why": "glossary"}
-{"en": "First Prince", "from": ["제1대공"], "to": "제1 대공", "why": "most rows of the table"}
+{"en": "First Prince", "from": ["제1대공", "제1왕자", "제1 왕자"], "to": "제1 대공", "why": "most rows of the table"}
 {"en": "Liao", "from": ["리아오"], "to": "랴오", "why": "glossary"}
 {"en": "[Dd]rop[Ss]hip", "from": ["드랍쉽", "드롭쉽", "드롭십", "드랍십"], "to": "강습상륙함", "why": "glossary"}
 {"en": "[Jj]ump[Ss]hip", "from": ["점프쉽", "점프십"], "to": "도약선", "why": "glossary"}
 {"en": "Tigress", "from": ["타이그리스", "타이그레스", "티그리스"], "to": "티그레스", "why": "most rows of the table"}
 {"en": "Bounty Hunter", "from": ["바운티 헌터"], "to": "현상금 사냥꾼", "why": "most rows of the table"}
-{"en": "Arcturan Guard", "from": ["아크투러스 근위대", "아크투루스 근위대", "아크투란 경비대", "악투란 경비대", "아크투란 가드"], "to": "아크투란 근위대", "why": "one name for the unit; Arcturan is 아크투란 in most rows"}
+{"en": "Arcturan Guard", "from": ["아크투러스 근위대", "아크투루스 근위대", "아크투란 경비대", "악투란 경비대", "아크투란 가드", "아르쿠투란 경비대"], "to": "아크투란 근위대", "why": "one name for the unit; Arcturan is 아크투란 in most rows"}
 {"en": "Arcturan", "from": ["악투란"], "to": "아크투란", "why": "most rows of the table"}
 {"en": "Arcturus", "from": ["아크투러스", "악튜러스", "아르크투루스"], "to": "아크투루스", "why": "most rows of the table"}
 {"en": "Tikonov", "from": ["티코노브"], "to": "티코노프", "why": "most rows of the table"}
 {"en": "St\\. Ives", "from": ["성 아이브스", "세인트 이브스", "세인트아이브스"], "to": "세인트 아이브스", "why": "most rows of the table"}
 {"en": "Sun-Tzu", "from": ["순쯔"], "to": "쑨쯔", "why": "most rows of the table"}
 {"en": "Oberon Confederation", "from": ["오베론 연방", "오베론 연맹"], "to": "오베론 연합", "why": "most rows of the table"}
-{"en": "Mercenary Review Board", "from": ["용병심사위원회", "용병 검토 위원회", "용병 심의 위원회", "용병평의회"], "to": "용병 심사 위원회", "why": "most rows of the table"}
-{"en": "[Nn]av ?[Pp]oint|\\bNav\\b", "from": ["내비 포인트", "네비 포인트", "네비포인트", "항법 지점"], "to": "내비포인트", "why": "most rows of the table"}
+{"en": "Mercenary Review Board", "from": ["용병심사위원회", "용병 검토 위원회", "용병 심의 위원회", "용병평의회", "머서너리 리뷰 보드", "용병심의위원회", "용병 평가 위원회", "용병평가위원회"], "to": "용병 심사 위원회", "why": "most rows of the table"}
+{"en": "[Nn]av ?[Pp]oint|\\bNav\\b", "from": ["내비 포인트", "네비 포인트", "네비포인트", "항법 지점", "항행지점", "항행 지점"], "to": "내비포인트", "why": "most rows of the table"}
 {"en": "Kell Hounds", "from": ["켈 하운즈"], "to": "켈 하운드", "why": "one form"}
 {"en": "Cavaliers", "from": ["캐벌리어스", "캐벌리어"], "to": "카발리어스", "why": "most rows of the table"}
 {"en": "Nik.s Cavaliers", "from": ["닉의 기병대", "니크의 기병대", "닉의 카발리어스"], "to": "니크의 카발리어스", "why": "the name of the player's company in most rows (21 of 32) and in the row that is the name itself"}
 {"en": "rejoined the Cavaliers|his Cavaliers happened", "from": ["기병대"], "to": "카발리어스", "why": "the two rows where the Cavaliers alone were written 기병대; narrow on purpose, 기병대 is also other units"}
-{"en": "Wolf.s Dragoons", "from": ["울프 용기병단", "울프의 드라군"], "to": "울프 용기병대", "why": "most rows of the table"}
+{"en": "Wolf.s Dragoons", "from": ["울프 용기병단", "울프의 드라군", "울프스 드라군", "울프 드라군"], "to": "울프 용기병대", "why": "most rows of the table"}
 {"en": "Gr[ae]y Death Legion", "from": ["그레이 데스 리전"], "to": "그레이 데스 군단", "why": "most rows of the table"}
 {"en": "Eridani Light Horse", "from": ["에리다니 경마대", "에리다니 라이트 호스"], "to": "에리다니 경기병대", "why": "most rows of the table"}
 {"en": "Chaos March", "from": ["카오스 변경 우주"], "to": "카오스 마치", "why": "a March is a region of a state, not the Periphery; most rows of the table"}
+{"en": "WarShip", "from": ["워쉽", "워십"], "to": "전함", "why": "most rows of the table (7 of 15); the second reading found the first one split"}
+{"en": "Operation REVIVAL", "from": ["소생 작전", "리바이벌 작전", "부흥 작전"], "to": "부활 작전", "why": "one form; the form of most rows before the first reading"}
+{"en": "Prince (Haakon )?Magnusson", "from": ["마그누손 왕자", "마그누손 공왕", "마그누손 공작", "마그누손 공"], "to": "마그누손 대공", "why": "an elected ruler, not a king's son; as First Prince (제1 대공)"}
+{"en": "Elected Prince", "from": ["선출 왕자"], "to": "선출 대공", "why": "as the row above"}
+{"en": "Elected Prince", "from": ["선출된 왕자"], "to": "선출된 대공", "why": "as the row above"}
+{"en": "Prince (Haakon )?Magnusson", "from": ["왕자님"], "to": "대공님", "why": "as the row above, where the title stands alone"}
+{"en": "Humphreys School of Warfare", "from": ["험프리스 전쟁 학교"], "to": "험프리스 전술 학교", "why": "as the two description rows"}
+{"en": "Ardan", "from": ["아르단"], "to": "아단", "why": "most rows of the table (24 of 37)"}
+{"en": "Takashi", "from": ["다카시"], "to": "타카시", "why": "most rows of the table"}
+{"en": "Sharilar", "from": ["슈릴라"], "to": "샤릴라", "why": "most rows of the table"}
+{"en": "Maskirovka", "from": ["마스키로브카"], "to": "마스키로프카", "why": "most rows of the table"}
+{"en": "Marcus", "from": ["마르쿠스"], "to": "마커스", "why": "most rows of the table"}
+{"en": "\\bTyr\\b", "from": ["티르의 메크"], "to": "티아르의 메크", "why": "티아르 in the other rows; narrow on purpose, 티르 is also part of the name 만스도티르"}
+{"en": "Dieron", "from": ["다이론", "디론"], "to": "디에론", "why": "most rows of the table"}
+{"en": "Ridzik", "from": ["리직"], "to": "리드지크", "why": "most rows of the table"}
+{"en": "Miraborg", "from": ["미라보리"], "to": "미라보그", "why": "most rows of the table"}
+{"en": "Gunzburg|Gunzberg", "from": ["군츠버그"], "to": "군츠부르크", "why": "most rows of the table"}
+{"en": "Luthien", "from": ["루션"], "to": "루시엔", "why": "most rows of the table"}
+{"en": "Regulus", "from": ["레굴로스"], "to": "레굴루스", "why": "most rows of the table"}
+{"en": "Sortek", "from": ["소텍"], "to": "소르텍", "why": "most rows of the table"}
+{"en": "Fransson", "from": ["프랜슨"], "to": "프란손", "why": "most rows of the table (23 of 29)"}
+{"en": "Vogel", "from": ["포겔"], "to": "보겔", "why": "most rows of the table"}
+{"en": "Crucis Lancers", "from": ["크루시스 창기병대"], "to": "크루시스 창병대", "why": "most rows of the table"}
+{"en": "Lexington Combat Group", "from": ["렉싱턴 전투단"], "to": "렉싱턴 타격대", "why": "most rows of the table"}
+{"en": "Isle of Skye", "from": ["아일 오브 스카이"], "to": "스카이 섬", "why": "most rows of the table"}
+{"en": "Commonality", "from": ["공동주", "공동성"], "to": "공동체", "why": "most rows of the table"}
+{"en": "[Jj]ump ?[Jj]et", "from": ["점프 젯", "점프 제트", "점프제트"], "to": "점프젯", "why": "glossary"}
+{"en": "Red Duke", "from": ["레드 듀크"], "to": "붉은 공작", "why": "most rows of the table"}
+{"en": "G[oö]tterd[aä]mm?[eu]rung Society", "from": ["고트다머룽 협회"], "to": "고트다머룽 조직", "why": "most rows of the table (31 of 40)"}
+{"en": "G[oö]tterd[aä]mm?[eu]rung Society", "from": ["위협이 협회만이"], "to": "위협이 조직만이", "why": "the same society named alone in two rows; narrow on purpose"}
+{"en": "Starmap|Star Map", "from": ["성간 지도", "스타맵"], "to": "성계 지도", "why": "the label of the screen"}
+{"en": "Lyran Intelligence Corps", "from": ["라이란 정보국"], "to": "라이란 정보부", "why": "most rows of the table"}
+{"en": "Chancellor", "from": ["주석"], "to": "총리", "why": "most rows of the table (45 of 46)"}
+{"en": "Thumb", "from": ["라이언스 섬"], "to": "라이언스 썸", "why": "chosen by the owner on 2027-01-01: the form of the region's name row; 섬 reads as island"}
+{"en": "the Thumb", "from": ["섬 지역"], "to": "썸 지역", "why": "as the row above"}
+{"en": "trial of possession", "from": ["소유의 재판", "점유권 시련", "소유권 재판"], "to": "소유의 시련", "why": "chosen by the owner on 2027-01-01: a Clan trial is fought, it is not a court case"}
+{"en": "trial of annihilation", "from": ["멸절의 재판", "절멸의 재판"], "to": "절멸의 시련", "why": "as the row above"}
+{"en": "^(?![\\s\\S]*(?:court|\\btried\\b))[\\s\\S]*\\btrials?\\b", "from": ["재판"], "to": "시련", "why": "as the row above; rows about a court of law (court, tried) are left alone"}
+{"en": "Magistracy", "from": ["카노푸스 행정국", "카노푸스 치안국", "카노푸스 치안령"], "to": "카노푸스 행정구", "why": "chosen by the owner on 2027-01-01: the form of the faction's name row"}
+{"en": "Magistracy", "from": ["치안령군"], "to": "행정구군", "why": "as the row above"}
+{"en": "Magistracy", "from": ["치안령의 이권"], "to": "행정구의 이권", "why": "as the row above"}
+{"en": "\\bNik\\b", "from": ["닉"], "to": "니크", "start": true, "why": "chosen by the owner on 2027-01-01: as the company name 니크의 카발리어스"}

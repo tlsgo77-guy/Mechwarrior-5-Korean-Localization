@@ -5,10 +5,11 @@
 The reviewers reported the same names written in several ways. translation/terms.jsonl lists
 the cases that can be settled mechanically:
   {"en": <regex the English text must match, "" = any row>, "from": [<variants>], "to": <form to use>, "why": ...}
-A variant is replaced only in rows whose English text matches. A particle that follows the
-replaced word is adjusted when the final sound changes (은/는, 이/가, 을/를, 과/와, 으로/로).
+  ("start": true = a variant counts only at the start of a word, for short names that are part of other words)
+A variant is replaced only in rows whose English text matches (case is ignored). A particle that follows the
+replaced word is adjusted when the final sound changes (은/는, 이/가, 을/를, 과/와, 으로/로, 이라고/라고 ...).
 
-Reads  work/en.jsonl, translation/upstream/ko-KR.jsonl, translation/fixes/review.jsonl,
+Reads  work/en.jsonl, translation/upstream/ko-KR.jsonl, translation/fixes/review.jsonl and review2.jsonl,
        translation/keep_english.jsonl
 Writes translation/fixes/terms.jsonl  (with --write; the name sorts after review.jsonl, so it is applied last)
 """
@@ -18,7 +19,13 @@ import re
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-PARTICLES = [('은', '는'), ('이', '가'), ('을', '를'), ('과', '와'), ('으로', '로'), ('이라', '라'), ('이여', '여')]
+# (form after a final consonant, form after a vowel); 으로/로 and what follows it is handled apart (rieul)
+PARTICLES = [('은', '는'), ('이', '가'), ('을', '를'), ('과', '와'), ('이라', '라'), ('이여', '여'),
+             ('과의', '와의'), ('과는', '와는'), ('과도', '와도'),
+             ('이라고', '라고'), ('이라면', '라면'), ('이라는', '라는'), ('이라도', '라도'), ('이라서', '라서'),
+             ('이란', '란'), ('이나', '나'), ('이다', '다'), ('이고', '고'), ('이며', '며'), ('이든', '든'),
+             ('이랑', '랑'), ('이야', '야'), ('이지', '지'), ('이죠', '죠'), ('이에요', '예요')]
+RO_TAILS = ['', '서', '써', '는', '도', '의', '부터', '서의', '서는']
 AFTER = r'(?=[\s.,!?…:;)\]\'"」』]|$)'
 
 
@@ -37,38 +44,52 @@ def final_consonant(word):
     return code % 28
 
 
-def replace(text, variant, to, token='\0'):
-    """Replaces variant by token (standing for `to`) and fits the particle that follows."""
-    old_f, new_f = final_consonant(variant), final_consonant(to)
+def replace(text, variants, to, start=False):
+    """Replaces every variant by `to` and fits the particle that follows.
 
-    def particle(m):
-        tail = m.group(1) or ''
+    One pass over the text with the variants and `to` itself as alternatives, longest first: a place
+    that already has `to` is left alone, and a variant that contains `to` (퓨질리어스 for 퓨질리어)
+    or that `to` contains (기병대 for 기갑기병대) is matched as a whole.
+    start: a variant counts only where no Hangul syllable stands before it (닉, but not 피닉스).
+    """
+    new_f = final_consonant(to)
+    forms = sorted({p for pair in PARTICLES for p in pair} | {ro + t for ro in ('으로', '로') for t in RO_TAILS},
+                   key=len, reverse=True)
+    words = sorted(set(variants) | {to}, key=len, reverse=True)
+    rx = re.compile(('(?<![가-힣])' if start else '') + '(' + '|'.join(re.escape(w) for w in words) + ')(?:([\'"’”」』]?)(' + '|'.join(forms) + ')' + AFTER + ')?')
+
+    def one(m):
+        # quote: a closing quotation mark between the word and its particle ('고트다머룽 조직'을)
+        word, quote, tail = m.group(1), m.group(2) or '', m.group(3) or ''
+        if word == to:
+            return m.group(0)
+        old_f = final_consonant(word)
         if not tail or old_f is None or new_f is None:
-            return token + tail
-        if tail in ('로', '으로'):
-            if tail == ('로' if old_f in (0, 8) else '으로'):
-                return token + ('로' if new_f in (0, 8) else '으로')
-            return token + tail
+            return to + quote + tail
+        ro = re.match('(으로|로)(.*)$', tail)
+        if ro and ro.group(2) in RO_TAILS:
+            if ro.group(1) == ('로' if old_f in (0, 8) else '으로'):
+                return to + quote + ('로' if new_f in (0, 8) else '으로') + ro.group(2)
+            return to + quote + tail
         if bool(old_f) == bool(new_f):
-            return token + tail
+            return to + quote + tail
         for with_f, without_f in PARTICLES:
             if tail == (with_f if old_f else without_f):
-                return token + (with_f if new_f else without_f)
-        return token + tail
+                return to + quote + (with_f if new_f else without_f)
+        return to + quote + tail
 
-    forms = sorted({p for pair in PARTICLES for p in pair}, key=len, reverse=True)
-    rx = re.compile(re.escape(variant) + '(?:(' + '|'.join(forms) + ')' + AFTER + ')?')
-    return rx.sub(particle, text)
+    return rx.sub(one, text)
 
 
 def main(argv):
     en = {(r['ns'], r['key']): r for r in load(os.path.join(ROOT, 'work', 'en.jsonl'))}
     table = {(r['ns'], r['key']): r['text'] for r in load(os.path.join(ROOT, 'translation', 'upstream', 'ko-KR.jsonl'))}
     hashes = {(r['ns'], r['key']): r['hash'] for r in load(os.path.join(ROOT, 'translation', 'upstream', 'ko-KR.jsonl'))}
-    for o in load(os.path.join(ROOT, 'translation', 'fixes', 'review.jsonl')):
-        if (o['ns'], o['key']) in en and o['en_hash'] == en[(o['ns'], o['key'])]['hash']:
-            table[(o['ns'], o['key'])] = o['ko']
-            hashes[(o['ns'], o['key'])] = o['en_hash']
+    for name in ('review.jsonl', 'review2.jsonl'):          # the fix files that are applied before terms.jsonl
+        for o in load(os.path.join(ROOT, 'translation', 'fixes', name)):
+            if (o['ns'], o['key']) in en and o['en_hash'] == en[(o['ns'], o['key'])]['hash']:
+                table[(o['ns'], o['key'])] = o['ko']
+                hashes[(o['ns'], o['key'])] = o['en_hash']
     for o in load(os.path.join(ROOT, 'translation', 'changed_ok.jsonl')):
         hashes[(o['ns'], o['key'])] = o['en_hash']
     keep = [(o['ns'], re.compile(o['key_re'])) for o in load(os.path.join(ROOT, 'translation', 'keep_english.jsonl'))]
@@ -84,13 +105,9 @@ def main(argv):
         text = table[k]
         used = []
         for i, rule in enumerate(rules):
-            if rule['en'] and not re.search(rule['en'], en[k]['text']):
+            if rule['en'] and not re.search(rule['en'], en[k]['text'], re.I):      # also ALL CAPS headings and lower-case mentions
                 continue
-            new = text
-            new = new.replace(rule['to'], '\0')      # the wanted form may contain a variant
-            for variant in rule['from']:
-                new = replace(new, variant, rule['to'])
-            new = new.replace('\0', rule['to'])
+            new = replace(text, rule['from'], rule['to'], rule.get('start', False))
             if new != text:
                 counts[i] += 1
                 used.append(rule['to'])

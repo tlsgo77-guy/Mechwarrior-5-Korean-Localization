@@ -1,0 +1,12 @@
+{"id": 558, "action": "skip", "why": "WarShip is settled for the whole table in translation/terms.jsonl (전함)"}
+{"id": 1068, "action": "skip", "why": "Operation REVIVAL is settled for the whole table in translation/terms.jsonl (부활 작전)"}
+{"id": 16534, "action": "skip", "why": "a debug option of the star map; what Beyond means there could not be found, the row stays"}
+{"id": 22679, "action": "skip", "why": "settled in translation/terms.jsonl (험프리스 전술 학교, as the two description rows)"}
+{"id": 26310, "action": "skip", "why": "Prince Magnusson is settled for the whole table in translation/terms.jsonl (대공, as First Prince)"}
+{"id": 25518, "action": "skip", "why": "the English of this row changed, so the correction cannot be dropped; the spelling is settled in translation/terms.jsonl (타카시)"}
+{"id": 16675, "sub": [["라이란 정보부은", "라이란 정보부는"]], "why": "particle"}
+{"ns": "MechWarriorEditor", "key": "Ryana_A1_M2_GP_4", "ko": "잘했어요. 민간인들은 지금 당장은 안전해요. 하지만 습격자들의 행패가 아직 끝난 게 아닌 것 같아요.", "why": "the first reading wrote this text into the next row (6644, dropped); it belongs here"}
+{"ns": "", "key": "43F6B97848DAF44C6D2A50B2B89CD6F5", "ko": "의뢰 물품 회수됨", "why": "Job item retrieved; the first reading wrote this text into the row Job Name (23439, dropped)"}
+{"ns": "", "key": "4C1CB8B14FF4826F3C472AB2FB2FEFE5", "ko": "메크를 클릭한 채 끌어서 활성 격납고나 지원 격납고의 어느 칸으로든 자유롭게 옮길 수 있습니다.", "why": "the first reading wrote this text into the next row (30750, dropped); it belongs here"}
+{"ns": "", "key": "F3A7D35F483E2C4214EBE18C1FC1F96F", "ko": "{days}{days}|plural(one=일, other=일)", "why": "not translated: the unit of a number of days"}
+{"ns": "EMWWindSeverity", "key": "0069B71A4804AA12E87A7DBA5D72C2F9", "ko": "고요한", "why": "not translated: wind severity, the other levels are 미량의, 연한, 적당한, 심한, 극심한"}

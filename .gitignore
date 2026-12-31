@@ -1,6 +1,7 @@
 # build output
 /bin/
 /build/
+/dist/
 __pycache__/
 *.pyc
 # working data: text and files taken out of the game, test screenshots, settings backups

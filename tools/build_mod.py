@@ -40,6 +40,7 @@ KO_TABLE = 'MW5Mercs/Content/Localization/Game/ko-KR/Game.locres'
 MOD_NAME = 'MW5KR'
 
 # file in mod/fonts -> font files of the game it stands in for (Content/UI/Font/...)
+FONT_LICENSE = 'TheJamsil-LICENSE.txt'
 FONTS = {
     'TheJamsil-2Light.ttf': ['Futura/Futura_Book'],
     'TheJamsil-3Regular.ttf': ['Futura/Futura_Medium', 'Roboto/Roboto-Regular', 'Roboto_Condensed/RobotoCondensed-Regular'],
@@ -263,6 +264,11 @@ def main(argv):
     with open(os.path.join(mod_dir, 'mod.json'), 'w', encoding='utf-8', newline='\r\n') as f:
         json.dump(mod, f, ensure_ascii=True, indent=3)
         f.write('\n')
+    # the font's terms of use travel with the font (a condition of redistributing it)
+    with open(os.path.join(ROOT, 'mod', 'fonts', FONT_LICENSE), 'rb') as f:
+        notice = f.read()
+    with open(os.path.join(mod_dir, FONT_LICENSE), 'wb') as f:
+        f.write(notice)
     with open(os.path.join(out_dir, 'report.txt'), 'w', encoding='utf-8', newline='\n') as f:
         f.write('\n'.join(report) + '\n')
     with open(os.path.join(out_dir, 'left_english.tsv'), 'w', encoding='utf-8', newline='\n') as f:

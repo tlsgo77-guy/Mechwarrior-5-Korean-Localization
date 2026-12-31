@@ -24,7 +24,7 @@
 {"id": 18648, "action": "accept", "why": "not a charity organisation"}
 {"id": 18829, "action": "accept", "why": "rank as in the other rows"}
 {"id": 18981, "action": "accept", "why": "a March is a region of a state, not the Periphery"}
-{"id": 19050, "action": "accept", "sub": [["엄지를", "섬을"], ["엄지", "섬"]], "why": "Thumb stays as the table has it everywhere; the other corrections are applied"}
+{"id": 19050, "action": "accept", "sub": [["엄지를", "썸을"], ["엄지", "썸"]], "why": "Thumb is 썸 (the owner's choice of 2027-01-01, see translation/terms.jsonl); the other corrections are applied"}
 {"id": 19744, "action": "use", "ko": "강화 인간을 지켜라", "why": "the Enhanced are people"}
 {"id": 26430, "action": "use", "ko": "퀘스트: 강화 인간을 지켜라", "why": "the Enhanced are people"}
 {"id": 20907, "action": "accept", "why": "an order to board, no name is asked for"}
@@ -47,3 +47,22 @@
 {"id": 29659, "action": "use", "ko": "레이더를 피해서", "why": "idiom"}
 {"id": 30322, "action": "use", "ko": "잘했어요, 코스를 완료했어요", "why": "one speech level"}
 {"id": 30592, "action": "accept", "why": "the memory core of the next row"}
+{"id": 1027, "action": "drop", "why": "second reading: the table has 티코노프 대연합, the correction moved one row to a form used once"}
+{"id": 3118, "action": "drop", "why": "second reading: the Clan trial is 재판 in the other rows"}
+{"id": 6385, "action": "drop", "why": "second reading: the spacing before the correction was right"}
+{"id": 6644, "action": "drop", "why": "second reading: the text of the row before (Ryana_A1_M2_GP_4) was written here"}
+{"id": 13104, "action": "drop", "why": "second reading: 아단 is the form of most rows"}
+{"id": 23439, "action": "drop", "why": "second reading: the text of the row Job item retrieved was written here"}
+{"id": 28574, "action": "drop", "why": "second reading: the sentence before the correction was right"}
+{"id": 30750, "action": "drop", "why": "second reading: the text of the row before (30749) was written here"}
+{"id": 19396, "action": "accept", "why": "held finding, read again on 2027-01-01: the row is the label Count"}
+{"id": 20755, "action": "accept", "why": "held finding, read again: the row is the label Elite"}
+{"id": 25111, "action": "accept", "why": "held finding, read again: NEAR is a distance"}
+{"id": 22439, "action": "accept", "why": "held finding, read again: High is not the highest step"}
+{"id": 27302, "action": "accept", "why": "held finding, read again: the row is the label Scroll"}
+{"id": 30359, "action": "accept", "why": "held finding, read again: as the row Wetlands.Swamp"}
+{"id": 18577, "action": "use", "ko": "카발리어스 기지", "why": "held finding, read again: the base of the Cavaliers, name as in terms.jsonl"}
+{"id": 8747, "action": "use", "ko": "안 했어.", "why": "held finding, read again: only the spacing; the answer fits the question before it"}
+{"id": 27545, "action": "use", "ko": "아르테미스 IV 장치가 장착된 2발의 단거리 무유도 미사일을 순차적으로 발사하는 무기입니다. 탄 퍼짐이 줄어들었습니다.", "why": "held finding, read again: in a stream was missing; the Artemis wording of the weapon family is kept"}
+{"id": 22540, "action": "use", "ko": "누르고 있는 동안 달리기", "why": "held finding, read again: a movement option, not a command to execute"}
+{"id": 29084, "action": "use", "ko": "다음 효과를 얻습니다: {NonLosQuirk}", "why": "held finding, read again: the placeholder is a whole effect line"}
