@@ -271,5 +271,21 @@
 {"en": "Rasalhague Regulars", "from": ["라살하그 정규연대"], "to": "라살하그 정규군", "why": "most rows of the table"}
 {"en": "[Aa]ctive [Hh]angar", "from": ["운용 격납고"], "to": "활성 격납고", "why": "the name on the screen"}
 {"en": "Turret", "from": ["터렛"], "to": "포탑", "why": "most rows of the table"}
-{"en": "Tai-?[Ss]hu", "from": ["타이슈", "타이-슈"], "to": "태수", "why": "the name row of the game"}
+{"en": "Tai[- ]?[Ss]hu", "from": ["타이슈", "타이-슈", "대수", "대장"], "to": "태수", "why": "the name row of the game"}
 {"en": "Sensitivity", "from": ["감도"], "to": "민감도", "why": "most rows of the table"}
+{"en": "\\bElias\\b", "from": ["일라이어스"], "to": "엘리아스", "why": "the owner's choice"}
+{"en": "\\bDaniel\\b", "from": ["대니얼"], "to": "다니엘", "why": "the owner's choice"}
+{"en": "\\bLaurel\\b", "from": ["로럴"], "to": "로렐", "why": "the owner's choice; the name row of the game"}
+{"en": "\\bLaurent\\b", "from": ["로란트"], "to": "로랑", "why": "the owner's choice; the name row of the game"}
+{"en": "\\bVelez\\b", "from": ["벨레즈", "벨리즈"], "to": "벨레스", "why": "the owner's choice; the name row of the game"}
+{"en": "\\bMcCleary\\b", "from": ["맥클리어리"], "to": "매클리어리", "why": "the owner's choice; the name row of the game"}
+{"en": "\\bAllard\\b", "from": ["알라드"], "to": "앨러드", "why": "the owner's choice; as in the Clans translation"}
+{"en": "\\bOrloff\\b", "from": ["오를로프"], "to": "올로프", "why": "the owner's choice; the name rows of the game"}
+{"en": "\\bPesht\\b", "from": ["페쉬트", "페시트"], "to": "페슈트", "why": "the owner's choice; as in the Clans translation"}
+{"en": "Taurian Corridor", "from": ["타우리안 통로"], "to": "타우리안 회랑", "why": "the owner's choice; the name row of the game"}
+{"en": "Last Frontier", "from": ["라스트 프런티어"], "to": "라스트 프론티어", "why": "the owner's choice"}
+{"en": "Solaris Games", "from": ["솔라리스 게임즈", "솔라리스 경기"], "to": "솔라리스 게임", "why": "the owner's choice"}
+{"en": "Galahad Wargames?", "from": ["갈라하드 군사훈련", "갈라하드 워게임"], "to": "갈라하드 모의전", "why": "the owner's choice"}
+{"en": "Terran Hegemony", "from": ["테란 헤게모니", "테란 패권국", "지구 제국"], "to": "테란 패권령", "why": "the owner's choice; as in the Clans translation"}
+{"en": "Shiao-zhang", "from": ["소장"], "to": "샤오장", "why": "the owner's choice; 소장 reads as the army rank"}
+{"en": "New Avalon Institute|NAIS", "from": ["뉴 아발론 과학연구원", "뉴 아발론 과학연구소", "뉴 아발론 연구소"], "to": "뉴 아발론 과학 연구소", "why": "the owner's choice; the name row of the game"}
