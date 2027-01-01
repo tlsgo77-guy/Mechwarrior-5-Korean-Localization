@@ -5,10 +5,12 @@
 //   other languages LanguageCulture=<id>,  mod MW5KR disabled (the game's own fonts)
 // The game is started through Steam ("-applaunch 784080"), falling back to MechWarrior.exe.
 //
-// [업데이트 확인] (only when the button is pressed, never on its own): asks GitHub for the latest release of
-// this project and, if it is newer than the installed mod, downloads the release package and replaces the
-// files of the mod (MW5Mercs\Mods\MW5KR: the pak, mod.json, the font's terms, table-version.txt).
+// [업데이트]: asks GitHub for the latest release of this project and, if it is newer than the installed mod
+// and the user agrees, downloads the release package and replaces the files of the mod
+// (MW5Mercs\Mods\MW5KR: the pak, mod.json, the font's terms, table-version.txt).
 // The launcher itself and the game's files are never replaced; see class Updater.
+// When the window opens the launcher asks GitHub once, in the background, which release is the latest and
+// colours the button if it is newer than the installed mod. Nothing is downloaded or changed by that.
 using System;
 using System.Collections;
 using System.Collections.Generic;
@@ -30,7 +32,7 @@ using Microsoft.Win32;
 [assembly: AssemblyProduct("MechWarrior5-KR")]
 // The launcher's own version: raised only when the launcher changes (the mod's version is in mod.json).
 // An update by the button leaves the launcher as it is and says so when the package carries a newer one.
-[assembly: AssemblyVersion("1.1.0.0")]
+[assembly: AssemblyVersion("1.1.1.0")]
 
 namespace MW5KRLauncher
 {
@@ -319,12 +321,12 @@ namespace MW5KRLauncher
             catch { return null; }
         }
 
-        static HttpWebRequest Request(string url)
+        static HttpWebRequest Request(string url, int timeout = 20000)
         {
             ServicePointManager.SecurityProtocol |= SecurityProtocolType.Tls12;
             HttpWebRequest request = (HttpWebRequest)WebRequest.Create(url);
             request.UserAgent = "MW5KRLauncher/" + Program.LauncherVersion.ToString(3);      // GitHub refuses requests without one
-            request.Timeout = 20000;
+            request.Timeout = timeout;
             request.ReadWriteTimeout = 30000;
             request.AutomaticDecompression = DecompressionMethods.GZip | DecompressionMethods.Deflate;
             return request;
@@ -340,12 +342,12 @@ namespace MW5KRLauncher
         }
 
         // Asks GitHub for the latest release (not a draft, not a pre-release) and its package.
-        public static ReleaseInfo Latest()
+        public static ReleaseInfo Latest(int timeout = 20000)
         {
             string json;
             try
             {
-                HttpWebRequest request = Request(LatestApi);
+                HttpWebRequest request = Request(LatestApi, timeout);
                 request.Accept = "application/vnd.github+json";
                 using (WebResponse response = request.GetResponse())
                 using (Stream stream = response.GetResponseStream())
@@ -643,12 +645,19 @@ namespace MW5KRLauncher
         readonly Label status;
         readonly Label versions;
         readonly Button play, update;
+        readonly ToolTip tip = new ToolTip();
         bool busy;
+        Version latest;      // the latest release GitHub told us about (null: not asked yet, or no answer)
 
         public MainForm()
         {
             Text = "MechWarrior 5 - 언어 선택";
             Font = new Font("Malgun Gothic", 10f);
+            // The sizes and places below are for 100% display scaling (96 dpi); at 125%, 150% ... the window
+            // and everything in it is enlarged with the text. (Without AutoScaleDimensions nothing was enlarged
+            // but the text, which was then cut off.)
+            SuspendLayout();
+            AutoScaleDimensions = new SizeF(96F, 96F);
             AutoScaleMode = AutoScaleMode.Dpi;
             FormBorderStyle = FormBorderStyle.FixedDialog;
             MaximizeBox = false;
@@ -735,7 +744,7 @@ namespace MW5KRLauncher
             };
             update = new Button
             {
-                Text = "업데이트 확인",
+                Text = "업데이트",
                 Location = new Point(272, 480),
                 Size = new Size(128, 30),
                 FlatStyle = FlatStyle.Flat,
@@ -745,22 +754,58 @@ namespace MW5KRLauncher
             AcceptButton = play;
             CancelButton = quit;
             Controls.AddRange(new Control[] { title, sub, box, status, play, quit, versions, update });
+            ResumeLayout(false);
+            PerformLayout();
             FormClosing += delegate(object sender, FormClosingEventArgs e)
             {
                 if (busy) { e.Cancel = true; status.Text = "업데이트하는 중에는 닫을 수 없습니다. 잠시 기다려 주세요."; }
             };
+            Shown += delegate { LookForUpdate(); };
             UpdateStatus();
             ShowVersions();
         }
 
+        bool UpdateAvailable
+        {
+            get
+            {
+                if (latest == null || !Updater.ModInstalled) return false;
+                Version mod = Updater.InstalledVersion();
+                return mod == null || latest > mod;
+            }
+        }
+
+        // The version line, and the update button in its plain or its "there is a newer release" colours.
         void ShowVersions()
         {
             Version mod = Updater.InstalledVersion();
             versions.Text = "한글 모드 " + (mod != null ? mod.ToString() : Updater.ModInstalled ? "(판 알 수 없음)" : "없음") +
                 "  ·  런처 " + Program.LauncherVersion.ToString(3);
+            bool available = UpdateAvailable;
+            update.BackColor = available ? Color.FromArgb(230, 200, 90) : BackColor;
+            update.ForeColor = available ? Color.FromArgb(24, 27, 31) : ForeColor;
+            update.Font = new Font("Malgun Gothic", 9f, available ? FontStyle.Bold : FontStyle.Regular);
+            tip.SetToolTip(update, available ? "새 판(" + latest + ")이 있습니다. 누르면 받을지 물어봅니다." : "새 판이 있는지 확인합니다.");
         }
 
-        // [업데이트 확인]: the only place where the launcher goes to the network.
+        // Once, when the window opens: asks which release is the latest so that the button can show it.
+        // Quiet: no message, and no network or a refusal from GitHub just leaves the button plain.
+        async void LookForUpdate()
+        {
+            if (!Updater.ModInstalled) return;
+            try
+            {
+                ReleaseInfo release = await Task.Run(() => Updater.Latest(8000));
+                if (IsDisposed) return;
+                latest = release.Version;
+                ShowVersions();
+                if (UpdateAvailable && !busy && status.Text == "")
+                    status.Text = "새 판(" + latest + ")이 있습니다. [업데이트]를 누르면 받을 수 있습니다.";
+            }
+            catch { }
+        }
+
+        // [업데이트]: asks again, and downloads and installs if the user agrees.
         async void CheckForUpdate()
         {
             if (busy) return;
@@ -777,6 +822,7 @@ namespace MW5KRLauncher
             {
                 status.Text = "새 판이 있는지 확인하는 중...";
                 ReleaseInfo release = await Task.Run(() => Updater.Latest());
+                latest = release.Version;
                 Version installed = Updater.InstalledVersion();
                 if (installed != null && release.Version <= installed)
                 {
