@@ -11,6 +11,8 @@
 // The launcher itself and the game's files are never replaced; see class Updater.
 // When the window opens the launcher asks GitHub once, in the background, which release is the latest and
 // colours the button if it is newer than the installed mod. Nothing is downloaded or changed by that.
+// A launcher newer than this one is told in a line at the bottom of the window (see Updater.NewerLauncher):
+// the button does not replace the launcher, install.cmd of the release package does.
 using System;
 using System.Collections;
 using System.Collections.Generic;
@@ -32,7 +34,7 @@ using Microsoft.Win32;
 [assembly: AssemblyProduct("MechWarrior5-KR")]
 // The launcher's own version: raised only when the launcher changes (the mod's version is in mod.json).
 // An update by the button leaves the launcher as it is and says so when the package carries a newer one.
-[assembly: AssemblyVersion("1.1.1.0")]
+[assembly: AssemblyVersion("1.1.3.0")]
 
 namespace MW5KRLauncher
 {
@@ -263,6 +265,7 @@ namespace MW5KRLauncher
         public Version Version;
         public string AssetName, Url, Sha256;
         public long Size;
+        public Version Launcher;                    // the launcher in that release, as its notes name it (null: not named)
     }
 
     sealed class UpdateResult
@@ -286,8 +289,14 @@ namespace MW5KRLauncher
         static readonly Regex PackageName = new Regex(@"^MW5-KR-(\d+\.\d+\.\d+)\.zip$");
         static readonly Regex VersionField = new Regex("\"version\"\\s*:\\s*\"([^\"]+)\"");
         static readonly Regex GameVersionField = new Regex("\"gameVersion\"\\s*:\\s*\"([^\"]+)\"");
+        // The notes of a release name the launcher in its package in a line that GitHub does not show:
+        //   <!-- launcher: 1.2.0 -->
+        // (tools/package.py prints the line). Without it a newer launcher is only known once the package is here.
+        static readonly Regex LauncherInNotesField = new Regex(@"<!--\s*launcher:\s*(\d+\.\d+\.\d+)\s*-->");
+        static readonly Regex LauncherRecordedField = new Regex(@"^launcher:\s*(\d+\.\d+\.\d+)\s*$", RegexOptions.Multiline);
 
         static string ModJson { get { return Path.Combine(Program.ModDir, "mod.json"); } }
+        static string VersionNote { get { return Path.Combine(Program.ModDir, "table-version.txt"); } }
         static string TempDir { get { return Path.Combine(Path.GetTempPath(), "MW5KR-update"); } }
 
         // (path in the package below its top folder, path below the mod folder, must be there)
@@ -308,6 +317,46 @@ namespace MW5KRLauncher
         }
 
         public static bool ModInstalled { get { return File.Exists(Program.ModPak); } }
+
+        static Version LauncherInNotes(string notes)
+        {
+            if (notes == null) return null;
+            Match m = LauncherInNotesField.Match(notes);
+            return m.Success ? ParseVersion(m.Groups[1].Value) : null;
+        }
+
+        // The launcher that was in the package of the last update by the button, as Apply wrote it down in
+        // table-version.txt (null: nothing written; install.cmd writes none, it installs its launcher itself).
+        public static Version RecordedLauncher()
+        {
+            try
+            {
+                if (!File.Exists(VersionNote)) return null;
+                string text = File.ReadAllText(VersionNote, Encoding.UTF8);
+                int end = text.IndexOf("\r\n\r\n", StringComparison.Ordinal);       // the head only, not the build report below it
+                Match m = LauncherRecordedField.Match(end >= 0 ? text.Substring(0, end) : text);
+                return m.Success ? ParseVersion(m.Groups[1].Value) : null;
+            }
+            catch { return null; }
+        }
+
+        static Version ThreeParts(Version v) { return new Version(v.Major, v.Minor, Math.Max(v.Build, 0)); }
+
+        // The newest launcher known to be newer than the running one, or null. Known from: the notes of the
+        // latest release (named; null when not asked or not named) and the package of the last update.
+        public static Version NewerLauncher(Version named)
+        {
+            Version newest = RecordedLauncher();
+            if (named != null && (newest == null || named > newest)) newest = named;
+            return newest != null && ThreeParts(newest) > ThreeParts(Program.LauncherVersion) ? ThreeParts(newest) : null;
+        }
+
+        // What the window, the dialogs and the command line say about a newer launcher.
+        public static string LauncherNotice(Version newer)
+        {
+            return "런처도 새 판(" + newer.ToString(3) + ")이 나왔습니다. 런처는 [업데이트]로 바뀌지 않습니다. " +
+                "릴리스의 zip을 받아 install.cmd를 실행하세요.";
+        }
 
         // The version in the installed mod.json; null when the mod is not installed or the file cannot be read.
         public static Version InstalledVersion()
@@ -385,7 +434,11 @@ namespace MW5KRLauncher
                     if (!Regex.IsMatch(digest, "^sha256:[0-9a-f]{64}$"))
                         throw new UpdateException("릴리스 파일의 해시(SHA-256)가 없어 내려받은 파일을 확인할 수 없습니다.\n릴리스 페이지에서 직접 받아 설치하세요.");
                     if (size <= 0 || size > MaxPackage) throw new UpdateException("릴리스 파일의 크기가 이상합니다: " + size);
-                    return new ReleaseInfo { Version = version, AssetName = name, Url = url, Sha256 = digest.Substring(7), Size = size };
+                    return new ReleaseInfo
+                    {
+                        Version = version, AssetName = name, Url = url, Sha256 = digest.Substring(7), Size = size,
+                        Launcher = LauncherInNotes(release.ContainsKey("body") ? release["body"] as string : null),
+                    };
                 }
                 throw new UpdateException("릴리스 " + version + "에 MW5-KR-" + version + ".zip 이 없습니다.");
             }
@@ -566,8 +619,10 @@ namespace MW5KRLauncher
 
             try
             {
-                File.WriteAllText(Path.Combine(Program.ModDir, "table-version.txt"),
-                    "MW5-KR " + result.Version + "\r\ncommit: " + commit + "\r\ninstalled: " +
+                // "launcher:" is read back by RecordedLauncher: the launcher that came with these files and was not installed
+                File.WriteAllText(VersionNote,
+                    "MW5-KR " + result.Version + "\r\ncommit: " + commit +
+                    (result.PackageLauncher != null ? "\r\nlauncher: " + result.PackageLauncher.ToString(3) : "") + "\r\ninstalled: " +
                     DateTime.Now.ToString("yyyy-MM-dd HH:mm") + " (by the launcher's update)\r\n\r\n" + report, new UTF8Encoding(false));
             }
             catch { }
@@ -598,9 +653,8 @@ namespace MW5KRLauncher
             if (result.PackageGameVersion != "" && game != "" && result.PackageGameVersion != game)
                 text += "\n\n이 판의 번역표는 게임 " + result.PackageGameVersion + "에 맞춰 만든 것이고 설치된 게임은 " + game +
                     "입니다. 영어 문장이 바뀐 줄은 영어로 보입니다.";
-            if (result.PackageLauncher != null && result.PackageLauncher > Program.LauncherVersion)
-                text += "\n\n런처도 새 판(" + result.PackageLauncher.ToString(3) + ")이 나왔습니다. 런처는 이 버튼으로 바뀌지 않습니다. " +
-                    "필요하면 릴리스의 zip 을 받아 install.cmd 를 실행하세요.\n" + ReleasesPage;
+            if (result.PackageLauncher != null && ThreeParts(result.PackageLauncher) > ThreeParts(Program.LauncherVersion))
+                text += "\n\n" + LauncherNotice(result.PackageLauncher) + "\n" + ReleasesPage;
             return text;
         }
 
@@ -625,6 +679,9 @@ namespace MW5KRLauncher
                 {
                     ReleaseInfo release = Latest();
                     Console.WriteLine("latest: " + release.Version + " (" + release.AssetName + ", " + release.Size + " bytes, sha256 " + release.Sha256 + ")");
+                    Version newer = NewerLauncher(release.Launcher);
+                    Console.WriteLine("launcher: " + Program.LauncherVersion.ToString(3) + (newer == null ? "" :
+                        ", newer: " + newer.ToString(3) + " (the update does not replace the launcher; install.cmd of the release package does)"));
                     if (installed != null && release.Version <= installed) { Console.WriteLine("up to date"); return 0; }
                     if (!install) { Console.WriteLine("update available"); return 0; }
                     string zip = Download(release, null);
@@ -644,10 +701,12 @@ namespace MW5KRLauncher
         readonly RadioButton[] radios;
         readonly Label status;
         readonly Label versions;
+        readonly LinkLabel launcherNote;
         readonly Button play, update;
         readonly ToolTip tip = new ToolTip();
         bool busy;
         Version latest;      // the latest release GitHub told us about (null: not asked yet, or no answer)
+        Version latestLauncher;      // the launcher that release names in its notes (null: not asked, or not named)
 
         public MainForm()
         {
@@ -751,9 +810,23 @@ namespace MW5KRLauncher
                 Font = new Font("Malgun Gothic", 9f),
             };
             update.Click += delegate { CheckForUpdate(); };
+            // Below the window's usual bottom edge: shown, and the window made taller for it, only when a newer
+            // launcher is known (ShowLauncherNote).
+            launcherNote = new LinkLabel
+            {
+                AutoSize = false,
+                Location = new Point(20, 520),
+                Size = new Size(380, 52),
+                ForeColor = Color.FromArgb(230, 200, 90),
+                LinkColor = Color.FromArgb(120, 180, 240),
+                ActiveLinkColor = Color.White,
+                Font = new Font("Malgun Gothic", 8.5f),
+                Visible = false,
+            };
+            launcherNote.LinkClicked += delegate { try { Process.Start(Updater.ReleasesPage); } catch { } };
             AcceptButton = play;
             CancelButton = quit;
-            Controls.AddRange(new Control[] { title, sub, box, status, play, quit, versions, update });
+            Controls.AddRange(new Control[] { title, sub, box, status, play, quit, versions, update, launcherNote });
             ResumeLayout(false);
             PerformLayout();
             FormClosing += delegate(object sender, FormClosingEventArgs e)
@@ -786,6 +859,28 @@ namespace MW5KRLauncher
             update.ForeColor = available ? Color.FromArgb(24, 27, 31) : ForeColor;
             update.Font = new Font("Malgun Gothic", 9f, available ? FontStyle.Bold : FontStyle.Regular);
             tip.SetToolTip(update, available ? "새 판(" + latest + ")이 있습니다. 누르면 받을지 물어봅니다." : "새 판이 있는지 확인합니다.");
+            ShowLauncherNote();
+        }
+
+        // The line about a newer launcher at the bottom, with the window as tall as it takes; without one the
+        // window ends below the update button as before. (All in the window's own, scaled measures.)
+        void ShowLauncherNote()
+        {
+            Version newer = Updater.NewerLauncher(latestLauncher);
+            if (newer != null)
+            {
+                const string link = "릴리스 페이지 열기";
+                string text = Updater.LauncherNotice(newer) + " " + link;
+                if (launcherNote.Text != text)
+                {
+                    launcherNote.Text = text;
+                    launcherNote.Links.Clear();
+                    launcherNote.Links.Add(text.Length - link.Length, link.Length);
+                }
+            }
+            launcherNote.Visible = newer != null;
+            int height = (newer != null ? launcherNote.Bottom : update.Bottom) + (update.Top - play.Bottom);
+            if (ClientSize.Height != height) ClientSize = new Size(ClientSize.Width, height);
         }
 
         // Once, when the window opens: asks which release is the latest so that the button can show it.
@@ -798,6 +893,7 @@ namespace MW5KRLauncher
                 ReleaseInfo release = await Task.Run(() => Updater.Latest(8000));
                 if (IsDisposed) return;
                 latest = release.Version;
+                latestLauncher = release.Launcher;
                 ShowVersions();
                 if (UpdateAvailable && !busy && status.Text == "")
                     status.Text = "새 판(" + latest + ")이 있습니다. [업데이트]를 누르면 받을 수 있습니다.";
@@ -823,6 +919,8 @@ namespace MW5KRLauncher
                 status.Text = "새 판이 있는지 확인하는 중...";
                 ReleaseInfo release = await Task.Run(() => Updater.Latest());
                 latest = release.Version;
+                latestLauncher = release.Launcher;
+                ShowLauncherNote();
                 Version installed = Updater.InstalledVersion();
                 if (installed != null && release.Version <= installed)
                 {
@@ -833,7 +931,10 @@ namespace MW5KRLauncher
                 if (MessageBox.Show(this,
                         "새 판이 있습니다.\n\n설치된 판: " + (installed != null ? installed.ToString() : "알 수 없음") +
                         "\n새 판: " + release.Version + " (" + (release.Size / 1048576.0).ToString("0.0") + " MB)\n\n" +
-                        "한글 모드(번역표와 글꼴)를 내려받아 바꿉니다. 런처와 게임 파일은 바꾸지 않습니다.\n지금 업데이트할까요?",
+                        "한글 모드(번역표와 글꼴)를 내려받아 바꿉니다. 런처와 게임 파일은 바꾸지 않습니다.\n" +
+                        (Updater.NewerLauncher(release.Launcher) == null ? "지금 업데이트할까요?" :
+                            "\n" + Updater.LauncherNotice(Updater.NewerLauncher(release.Launcher)) +
+                            "\n(그렇게 하면 한글 모드도 함께 새 판이 됩니다. 그러려면 [아니요]를 누르세요.)\n\n지금 한글 모드만 업데이트할까요?"),
                         Text, MessageBoxButtons.YesNo, MessageBoxIcon.Question) != DialogResult.Yes)
                 {
                     status.Text = "업데이트하지 않았습니다 (새 판: " + release.Version + ").";

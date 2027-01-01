@@ -8,9 +8,14 @@ installs them as they are. The pak in it is the one built for the game version i
 on another game version the rows whose English changed are shown in English (the game does that).
 
 Run build.ps1 first. Nothing is built here, and nothing outside dist/ is written.
+
+The last line printed, <!-- launcher: x.y.z -->, belongs in the notes of the release (GitHub does not show
+it): the launcher reads it from the latest release and tells the users of an older launcher that theirs
+is not replaced by its update button. A release without the line still updates; they are told afterwards.
 """
 import hashlib
 import os
+import re
 import subprocess
 import sys
 import zipfile
@@ -36,6 +41,18 @@ FILES = [
 CMD = '@echo off\r\npowershell -NoProfile -ExecutionPolicy Bypass -File "%~dp0{script}" %*\r\necho.\r\npause\r\n'
 
 
+def launcher_versions():
+    """The launcher's version in its source and in the built file ('x.y.z'; '' when it cannot be read)."""
+    with open(os.path.join(ROOT, 'launcher', 'Launcher.cs'), encoding='utf-8') as f:
+        m = re.search(r'AssemblyVersion\("(\d+\.\d+\.\d+)\.\d+"\)', f.read())
+    source = m.group(1) if m else ''
+    with open(os.path.join(ROOT, 'bin', 'MW5KRLauncher.exe'), 'rb') as f:
+        # the version resource the compiler writes: the name "Assembly Version" and its value, both UTF-16
+        m = re.search('Assembly Version'.encode('utf-16-le') + rb'(?:\x00\x00)+((?:[0-9.]\x00)+)', f.read())
+    built = '.'.join(m.group(1).decode('utf-16-le').split('.')[:3]) if m else ''
+    return source, built
+
+
 def main():
     with open(os.path.join(ROOT, 'VERSION'), encoding='utf-8') as f:
         version = f.read().split()[0]
@@ -47,6 +64,11 @@ def main():
         if ('"version": "%s"' % version) not in f.read():
             print('build/MW5KR/mod.json was built for another VERSION; run build.ps1 again.')
             return 1
+    source, launcher = launcher_versions()
+    if not launcher or source != launcher:
+        print('bin/MW5KRLauncher.exe is launcher %s, launcher/Launcher.cs is %s; run build.ps1 -LauncherOnly.'
+              % (launcher or '(unreadable)', source or '(unreadable)'))
+        return 1
     commit = ''
     try:
         commit = subprocess.run(['git', '-C', ROOT, 'rev-parse', '--short', 'HEAD'], capture_output=True, text=True).stdout.strip()
@@ -72,6 +94,7 @@ def main():
     with open(path, 'rb') as f:
         digest = hashlib.sha256(f.read()).hexdigest()
     print('%s (%d bytes, %d files)\nsha256 %s\ncommit %s' % (path, os.path.getsize(path), count, digest, commit))
+    print('launcher %s; put this line in the release notes:\n<!-- launcher: %s -->' % (launcher, launcher))
     return 0
 
 
