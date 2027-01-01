@@ -117,3 +117,33 @@
 {"en": "UrbanMech", "from": ["어번메크"], "to": "어반메크", "why": "most rows of the table"}
 {"en": "Centurion", "from": ["센추리온"], "to": "센츄리온", "why": "most rows of the table"}
 {"en": "Amphigean", "from": ["암피지안"], "to": "암피지언", "why": "most rows of the table (the unit name; planet names are not touched)"}
+{"en": "loadout of the 'Mech changes", "from": ["메크의 설정이 변경되거나"], "to": "메크의 로드아웃이 변경되거나", "why": "chosen by the owner on 2027-01-01, the same word as in the MW5 Clans translation: Loadout = 로드아웃"}
+{"en": "loadout of the 'Mech changes", "from": ["이전 설정"], "to": "이전 로드아웃", "why": "chosen by the owner on 2027-01-01, the same word as in the MW5 Clans translation: Loadout = 로드아웃"}
+{"en": "verify the loadouts are correct", "from": ["메크들의 무장이"], "to": "메크들의 로드아웃이", "why": "chosen by the owner on 2027-01-01, the same word as in the MW5 Clans translation: Loadout = 로드아웃"}
+{"en": "MechLabLoad", "from": ["메크 연구소 설정"], "to": "메크 연구소 로드아웃", "why": "chosen by the owner on 2027-01-01, the same word as in the MW5 Clans translation: Loadout = 로드아웃"}
+{"en": "load-?outs?", "from": ["장비 설정", "장비 구성", "무장 구성"], "to": "로드아웃", "why": "chosen by the owner on 2027-01-01, the same word as in the MW5 Clans translation: Loadout = 로드아웃"}
+{"en": "during its cooldown", "from": ["냉각 중", "재장전 대기 중"], "to": "쿨다운 중", "why": "chosen by the owner on 2027-01-01, the same word as in the MW5 Clans translation: Cooldown = 쿨다운 (냉각 is the heat system)"}
+{"en": "extremely long cooldown", "from": ["재장전 시간"], "to": "쿨다운", "why": "chosen by the owner on 2027-01-01, the same word as in the MW5 Clans translation: Cooldown = 쿨다운"}
+{"en": "without initial cooldown", "from": ["초기 대기 시간"], "to": "초기 쿨다운", "why": "chosen by the owner on 2027-01-01, the same word as in the MW5 Clans translation: Cooldown = 쿨다운"}
+{"en": "cool-?\\s?downs?", "from": ["재사용 대기시간", "재사용 대기 시간", "쿨 다운", "쿨타임"], "to": "쿨다운", "why": "chosen by the owner on 2027-01-01, the same word as in the MW5 Clans translation: Cooldown = 쿨다운"}
+{"en": "Salvage screens", "from": ["잔해 회수 화면"], "to": "회수 화면", "why": "chosen by the owner on 2027-01-01, the same word as in the MW5 Clans translation: Salvage = 회수; the screen is 회수 in the other rows"}
+{"en": "collect salvage", "from": ["수집품 회수"], "to": "회수품 획득", "why": "chosen by the owner on 2027-01-01, the same word as in the MW5 Clans translation: Salvage = 회수품"}
+{"en": "about to be salvage", "from": ["인양품 신세"], "to": "고철 신세", "why": "a figure of speech, 고철 신세 as in the other rows (Salvage as the system is 회수)"}
+{"en": "Vining Engineering", "from": ["구조팀"], "to": "회수팀", "why": "chosen by the owner on 2027-01-01, the same word as in the MW5 Clans translation: Salvage = 회수 (not a rescue team)"}
+{"en": "salvage (team|crew)", "from": ["구난팀", "수색팀"], "to": "회수팀", "why": "chosen by the owner on 2027-01-01, the same word as in the MW5 Clans translation: Salvage = 회수"}
+{"en": "salvage shares", "from": ["전리품 지분", "샐비지 지분"], "to": "회수 지분", "why": "chosen by the owner on 2027-01-01, the same word as in the MW5 Clans translation: Salvage = 회수; 회수 지분 in the other rows"}
+{"en": "Claim your salvaged items", "from": ["회수한 인양품"], "to": "회수한 물품", "why": "chosen by the owner on 2027-01-01, the same word as in the MW5 Clans translation: Salvage = 회수 (회수한 회수품 would say it twice)"}
+{"en": "salvag", "from": ["인양품", "인양물", "전리품", "노획품", "노획물"], "to": "회수품", "why": "chosen by the owner on 2027-01-01, the same word as in the MW5 Clans translation: Salvage = 회수품", "not": "MechWarriors are salvageable"}
+{"en": "salvag", "from": ["노획"], "to": "회수", "why": "chosen by the owner on 2027-01-01, the same word as in the MW5 Clans translation: Salvage = 회수. Not where the English says captured or taken", "not": "captur|taken in battle"}
+{"en": "salvag", "from": ["인양"], "to": "회수", "why": "chosen by the owner on 2027-01-01, the same word as in the MW5 Clans translation: Salvage = 회수"}
+{"en": "warship", "from": ["전투함"], "to": "전함", "why": "chosen by the owner on 2027-01-01, the same word as in the MW5 Clans translation: WarShip = 전함"}
+{"en": "military district", "from": ["군사 지구", "군사지구", "군사 구역", "군사구역", "군사구", "군 관구", "군구", "관구"], "to": "군관구", "why": "chosen by the owner on 2027-01-01, the same word as in the MW5 Clans translation: Military District = 군관구"}
+{"en": "lance-?\\s?mate", "from": ["랜스원", "랜스 메이트", "랜스 동료", "랜스 전우"], "to": "랜스메이트", "why": "chosen by the owner on 2027-01-01, the same word as in the MW5 Clans translation: Lancemate = 랜스메이트"}
+{"en": "star-?\\s?mate", "from": ["스타 동료", "스타 메이트"], "to": "스타메이트", "why": "chosen by the owner on 2027-01-01, the same word as in the MW5 Clans translation: Starmate = 스타메이트"}
+{"en": "placed in these bays", "from": ["이 격납고에 배치된"], "to": "이 베이에 배치된", "why": "chosen by the owner on 2027-01-01, the same word as in the MW5 Clans translation: 'Mech Bay = 메크 베이 (격납고 is the hangar in the same sentence)"}
+{"en": "under the 'Mech bay", "from": ["메크 구역"], "to": "메크 베이", "why": "chosen by the owner on 2027-01-01, the same word as in the MW5 Clans translation: 'Mech Bay = 메크 베이"}
+{"en": "mech\\s?bay", "from": ["메크 격납고", "메크베이", "메크 수리소"], "to": "메크 베이", "why": "chosen by the owner on 2027-01-01, the same word as in the MW5 Clans translation: 'Mech Bay = 메크 베이"}
+{"en": "\\bNARC\\b", "from": ["Narc 신호기", "NARC 신호기", "나크 신호기"], "to": "NARC 비컨", "why": "chosen by the owner on 2027-01-01, the same word as in the MW5 Clans translation: NARC in capitals like TAG and ECM, Beacon = 비컨"}
+{"en": "\\bNARC\\b", "from": ["유도신호기", "표지기"], "to": "비컨", "why": "chosen by the owner on 2027-01-01, the same word as in the MW5 Clans translation: Beacon = 비컨"}
+{"en": "\\bNARC\\b", "from": ["나르크", "나크", "Narc", "narc"], "to": "NARC", "why": "chosen by the owner on 2027-01-01, the same word as in the MW5 Clans translation: NARC in capitals like TAG and ECM", "read": "나크"}
+{"en": "\\bNARC\\b|^\\s*beacon\\s*$", "from": ["비콘"], "to": "비컨", "why": "chosen by the owner on 2027-01-01, the same word as in the MW5 Clans translation: Beacon = 비컨 (standard spelling)"}

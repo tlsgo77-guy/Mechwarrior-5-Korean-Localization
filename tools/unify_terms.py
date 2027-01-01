@@ -6,6 +6,8 @@ The reviewers reported the same names written in several ways. translation/terms
 the cases that can be settled mechanically:
   {"en": <regex the English text must match, "" = any row>, "from": [<variants>], "to": <form to use>, "why": ...}
   ("start": true = a variant counts only at the start of a word, for short names that are part of other words)
+  ("not": <regex> = rows whose English text matches it are left alone)
+  ("read": <Hangul> = how `to` is spoken when it is not written in Hangul, "나크" for NARC; the particle is fitted to it)
 A variant is replaced only in rows whose English text matches (case is ignored). A particle that follows the
 replaced word is adjusted when the final sound changes (은/는, 이/가, 을/를, 과/와, 으로/로, 이라고/라고 ...).
 
@@ -44,7 +46,7 @@ def final_consonant(word):
     return code % 28
 
 
-def replace(text, variants, to, start=False):
+def replace(text, variants, to, start=False, read=None):
     """Replaces every variant by `to` and fits the particle that follows.
 
     One pass over the text with the variants and `to` itself as alternatives, longest first: a place
@@ -52,7 +54,7 @@ def replace(text, variants, to, start=False):
     or that `to` contains (기병대 for 기갑기병대) is matched as a whole.
     start: a variant counts only where no Hangul syllable stands before it (닉, but not 피닉스).
     """
-    new_f = final_consonant(to)
+    new_f = final_consonant(read or to)
     forms = sorted({p for pair in PARTICLES for p in pair} | {ro + t for ro in ('으로', '로') for t in RO_TAILS},
                    key=len, reverse=True)
     words = sorted(set(variants) | {to}, key=len, reverse=True)
@@ -107,7 +109,9 @@ def main(argv):
         for i, rule in enumerate(rules):
             if rule['en'] and not re.search(rule['en'], en[k]['text'], re.I):      # also ALL CAPS headings and lower-case mentions
                 continue
-            new = replace(text, rule['from'], rule['to'], rule.get('start', False))
+            if rule.get('not') and re.search(rule['not'], en[k]['text'], re.I):
+                continue
+            new = replace(text, rule['from'], rule['to'], rule.get('start', False), rule.get('read'))
             if new != text:
                 counts[i] += 1
                 used.append(rule['to'])
