@@ -11,7 +11,7 @@ the cases that can be settled mechanically:
 A variant is replaced only in rows whose English text matches (case is ignored). A particle that follows the
 replaced word is adjusted when the final sound changes (은/는, 이/가, 을/를, 과/와, 으로/로, 이라고/라고 ...).
 
-Reads  work/en.jsonl, translation/upstream/ko-KR.jsonl, translation/fixes/review.jsonl and review2.jsonl,
+Reads  work/en.jsonl, translation/upstream/ko-KR.jsonl, translation/fixes/review.jsonl, review2.jsonl and review3.jsonl,
        translation/keep_english.jsonl
 Writes translation/fixes/terms.jsonl  (with --write; the name sorts after review.jsonl, so it is applied last)
 """
@@ -87,7 +87,7 @@ def main(argv):
     en = {(r['ns'], r['key']): r for r in load(os.path.join(ROOT, 'work', 'en.jsonl'))}
     table = {(r['ns'], r['key']): r['text'] for r in load(os.path.join(ROOT, 'translation', 'upstream', 'ko-KR.jsonl'))}
     hashes = {(r['ns'], r['key']): r['hash'] for r in load(os.path.join(ROOT, 'translation', 'upstream', 'ko-KR.jsonl'))}
-    for name in ('review.jsonl', 'review2.jsonl'):          # the fix files that are applied before terms.jsonl
+    for name in ('review.jsonl', 'review2.jsonl', 'review3.jsonl'):          # the fix files that are applied before terms.jsonl
         for o in load(os.path.join(ROOT, 'translation', 'fixes', name)):
             if (o['ns'], o['key']) in en and o['en_hash'] == en[(o['ns'], o['key'])]['hash']:
                 table[(o['ns'], o['key'])] = o['ko']

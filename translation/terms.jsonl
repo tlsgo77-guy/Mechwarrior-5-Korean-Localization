@@ -147,3 +147,129 @@
 {"en": "\\bNARC\\b", "from": ["유도신호기", "표지기"], "to": "비컨", "why": "chosen by the owner on 2027-01-01, the same word as in the MW5 Clans translation: Beacon = 비컨"}
 {"en": "\\bNARC\\b", "from": ["나르크", "나크", "Narc", "narc"], "to": "NARC", "why": "chosen by the owner on 2027-01-01, the same word as in the MW5 Clans translation: NARC in capitals like TAG and ECM", "read": "나크"}
 {"en": "\\bNARC\\b|^\\s*beacon\\s*$", "from": ["비콘"], "to": "비컨", "why": "chosen by the owner on 2027-01-01, the same word as in the MW5 Clans translation: Beacon = 비컨 (standard spelling)"}
+{"en": "Arkab", "from": ["아르캅", "아카브"], "to": "아르카브", "why": "most rows of the table"}
+{"en": "Lyran Guards?", "from": ["라이란 경비대", "라이란 가드"], "to": "라이란 근위대", "why": "most rows of the table"}
+{"en": "Tharkad", "from": ["타르카드"], "to": "타카드", "why": "most rows of the table"}
+{"en": "Thomas Marik", "from": ["토머스 마릭"], "to": "토마스 마릭", "why": "most rows of the table"}
+{"en": "Noton", "from": ["노턴"], "to": "노튼", "why": "most rows of the table"}
+{"en": "Behemoth", "from": ["베헤모스"], "to": "베히모스", "why": "most rows of the table"}
+{"en": "Cataphract", "from": ["카타프락트", "카타프랙트"], "to": "캐터프랙트", "why": "most rows of the table"}
+{"en": "Crucis Lancers", "from": ["크루시스 랜서스", "크루시스 랜서"], "to": "크루시스 창병대", "why": "most rows of the table"}
+{"en": "Dragoon", "from": ["용기병단"], "to": "용기병대", "why": "most rows of the table"}
+{"en": "Ives Compact", "from": ["아이브스 콤팩트", "아이브스 협정"], "to": "아이브스 협약", "why": "most rows of the table"}
+{"en": "Owens", "from": ["오언스"], "to": "오웬스", "why": "most rows of the table"}
+{"en": "Regulan Hussars", "from": ["레굴루스 후사르", "레귤란 후사르", "레귤런 후사르"], "to": "레굴란 후사르", "why": "most rows of the table"}
+{"en": "Ronan", "from": ["로넌"], "to": "로난", "why": "most rows of the table"}
+{"en": "Anders", "from": ["안데르스"], "to": "앤더스", "why": "the name row of the game"}
+{"en": "Avalon", "from": ["애벌론"], "to": "아발론", "why": "most rows of the table"}
+{"en": "Bangor", "from": ["뱅고르"], "to": "뱅고어", "why": "most rows of the table"}
+{"en": "Campaign Missions?", "from": ["캠페인 미션"], "to": "캠페인 임무", "why": "most rows of the table"}
+{"en": "Canopian Fusiliers", "from": ["캐노피안 퓨질리어"], "to": "카노푸스 퓨질리어", "why": "Canopus is 카노푸스 in most rows"}
+{"en": "Dumoss", "from": ["뒤모스"], "to": "듀모스", "why": "most rows of the table"}
+{"en": "Simon Dumoss", "from": ["시몬"], "to": "사이먼", "why": "most rows of the table"}
+{"en": "\\bHenrik\\b", "from": ["헨릭"], "to": "헨리크", "why": "most rows of the table"}
+{"en": "Hendrick", "from": ["헨릭"], "to": "헨드릭", "why": "most rows of the table"}
+{"en": "Malthus", "from": ["말투스"], "to": "말서스", "why": "most rows of the table"}
+{"en": "Shenzeng", "from": ["셴젱"], "to": "셴장", "why": "most rows of the table"}
+{"en": "TharHes", "from": ["타레스", "타헤스"], "to": "타르헤스", "why": "most rows of the table"}
+{"en": "Upgrade Blueprint", "from": ["업그레이드 청사진"], "to": "업그레이드 설계도", "why": "most rows of the table"}
+{"en": "Willman", "from": ["월먼"], "to": "윌먼", "why": "the name row of the game"}
+{"en": "Adam Steiner", "from": ["애덤 스타이너"], "to": "아담 스타이너", "why": "most rows of the table"}
+{"en": "Allistair", "from": ["앨리스테어"], "to": "알리스테어", "why": "most rows of the table"}
+{"en": "Almunge", "from": ["알뭉게"], "to": "알문게", "why": "most rows of the table"}
+{"en": "Amphigean", "from": ["암피게안", "암피기언"], "to": "암피지언", "why": "most rows of the table"}
+{"en": "Amphigean Light Assault", "from": ["경돌격단", "경공격단"], "to": "경강습단", "why": "most rows of the table"}
+{"en": "Arcturan", "from": ["아르크투란"], "to": "아크투란", "why": "most rows of the table"}
+{"en": "Bowen", "from": ["보언"], "to": "보웬", "why": "most rows of the table"}
+{"en": "Chairman Nakamura", "from": ["나카무라 의장"], "to": "나카무라 회장", "why": "most rows of the table"}
+{"en": "Taurian", "from": ["타우리아"], "to": "타우리안", "why": "most rows of the table"}
+{"en": "Diemen", "from": ["디먼"], "to": "디멘", "why": "most rows of the table"}
+{"en": "Duncan", "from": ["덩컨"], "to": "던컨", "why": "most rows of the table"}
+{"en": "High Reward", "from": ["고액 보상"], "to": "높은 보상", "why": "most rows of the table"}
+{"en": "Markson", "from": ["막슨"], "to": "마크슨", "why": "most rows of the table"}
+{"en": "Marauder", "from": ["머라우더", "마로더"], "to": "머로더", "why": "most rows of the table"}
+{"en": "Radstadt", "from": ["라트슈타트"], "to": "라드슈타트", "why": "most rows of the table"}
+{"en": "Scimitar", "from": ["스키미타", "스키미터"], "to": "시미터", "why": "most rows of the table"}
+{"en": "Starmap|Star Map|STARMAP", "from": ["항성 지도"], "to": "성계 지도", "why": "most rows of the table"}
+{"en": "Successor States?", "from": ["후계국"], "to": "계승국", "why": "most rows of the table"}
+{"en": "Tanaka", "from": ["타나카"], "to": "다나카", "why": "most rows of the table"}
+{"en": "Twycross", "from": ["트위크로스"], "to": "트와이크로스", "why": "most rows of the table"}
+{"en": "Acton", "from": ["액턴"], "to": "액튼", "why": "most rows of the table"}
+{"en": "Ambriz", "from": ["암브리즈"], "to": "앰브리즈", "why": "most rows of the table"}
+{"en": "Annihilator", "from": ["애니힐레이터", "아나이얼레이터"], "to": "어나이얼레이터", "why": "the name row of the game"}
+{"en": "Auldhouse", "from": ["아둘하우스"], "to": "올드하우스", "why": "most rows of the table"}
+{"en": "Bushwacker", "from": ["부시왜커"], "to": "부시웨커", "why": "most rows of the table"}
+{"en": "Caballero", "from": ["카발레로스"], "to": "카바예로스", "why": "most rows of the table"}
+{"en": "Cambridge", "from": ["캠브리지"], "to": "케임브리지", "why": "most rows of the table"}
+{"en": "Candace", "from": ["칸디스"], "to": "캔디스", "why": "most rows of the table"}
+{"en": "Hell.s Horses", "from": ["헬즈 호시즈"], "to": "헬스 호시스", "why": "most rows of the table"}
+{"en": "Coliseum", "from": ["콜리세움"], "to": "콜로세움", "why": "most rows of the table"}
+{"en": "Corsair", "from": ["코르세어"], "to": "커세어", "why": "most rows of the table"}
+{"en": "Defiance", "from": ["데파이언스"], "to": "디파이언스", "why": "most rows of the table"}
+{"en": "Defiance Industries", "from": ["디파이언스 인더스트리스", "디파이언스 인더스트리즈"], "to": "디파이언스 인더스트리", "why": "most rows of the table"}
+{"en": "Dieron Regulars", "from": ["디에론 레귤러스", "디에론 레귤러"], "to": "디에론 정규군", "why": "most rows of the table"}
+{"en": "Dimitri", "from": ["디미트리"], "to": "드미트리", "why": "most rows of the table"}
+{"en": "Doriya", "from": ["도리야"], "to": "도리아", "why": "most rows of the table"}
+{"en": "DuraPaq", "from": ["듀라팩"], "to": "듀라팍", "why": "most rows of the table"}
+{"en": "Eire", "from": ["에이레"], "to": "아이레", "why": "most rows of the table"}
+{"en": "Elgin", "from": ["엘긴"], "to": "엘진", "why": "most rows of the table"}
+{"en": "Fengo", "from": ["펭고"], "to": "펜고", "why": "most rows of the table"}
+{"en": "Galedon", "from": ["갈데온"], "to": "갈레돈", "why": "most rows of the table"}
+{"en": "G.tterd.mmerung", "from": ["괴터데메룽"], "to": "고트다머룽", "why": "most rows of the table"}
+{"en": "Gunslinger", "from": ["건슬링거"], "to": "건슬링어", "why": "most rows of the table"}
+{"en": "Halstead", "from": ["홀스테드"], "to": "할스테드", "why": "most rows of the table"}
+{"en": "Herrera", "from": ["헤레라"], "to": "에레라", "why": "most rows of the table"}
+{"en": "Inglorious", "from": ["잉글로리어스"], "to": "인글로리어스", "why": "most rows of the table"}
+{"en": "Outkasts", "from": ["아웃캐스츠"], "to": "아웃캐스트", "why": "most rows of the table"}
+{"en": "Jasmine", "from": ["재스민"], "to": "자스민", "why": "most rows of the table"}
+{"en": "Javelin", "from": ["자벨린"], "to": "재블린", "why": "most rows of the table"}
+{"en": "Kabah Guard", "from": ["카바 경비대", "카바 근위대"], "to": "카바 수비대", "why": "most rows of the table"}
+{"en": "Kelswa Guard", "from": ["켈스와 친위대"], "to": "켈스와 근위대", "why": "most rows of the table"}
+{"en": "Kerensky", "from": ["커렌스키"], "to": "케렌스키", "why": "most rows of the table"}
+{"en": "Kobe", "from": ["코베"], "to": "고베", "why": "most rows of the table"}
+{"en": "Lawrence", "from": ["로런스"], "to": "로렌스", "why": "most rows of the table"}
+{"en": "Leopard", "from": ["레퍼드"], "to": "레오파드", "why": "most rows of the table"}
+{"en": "Lush Canyon", "from": ["울창한 협곡"], "to": "무성한 협곡", "why": "most rows of the table"}
+{"en": "Lyons Thumb", "from": ["라이언스 섬"], "to": "라이언스 썸", "why": "chosen by the owner"}
+{"en": "Tseczak", "from": ["체츠작"], "to": "체차크", "why": "most rows of the table"}
+{"en": "Manderly", "from": ["만더리"], "to": "만덜리", "why": "most rows of the table"}
+{"en": "McGee", "from": ["멕기"], "to": "맥기", "why": "most rows of the table"}
+{"en": "Metals", "from": ["메탈즈"], "to": "메탈스", "why": "most rows of the table"}
+{"en": "Oriente Hussars", "from": ["오리엔트 후사르"], "to": "오리엔테 후사르", "why": "most rows of the table"}
+{"en": "Trevaline", "from": ["트레발린"], "to": "트레벌린", "why": "most rows of the table"}
+{"en": "Quickscell", "from": ["퀵스셀"], "to": "퀵셀", "why": "most rows of the table"}
+{"en": "Rashpur", "from": ["래쉬퍼"], "to": "래시퍼", "why": "most rows of the table"}
+{"en": "Ravid", "from": ["래비드"], "to": "라비드", "why": "most rows of the table"}
+{"en": "Richard", "from": ["리차드"], "to": "리처드", "why": "most rows of the table"}
+{"en": "Sebastian Spears", "from": ["세바스티안 스피어스"], "to": "세바스찬 스피어스", "why": "most rows of the table"}
+{"en": "Shadow Hawk", "from": ["섀도 호크"], "to": "섀도우 호크", "why": "most rows of the table"}
+{"en": "Solaris Arms", "from": ["솔라리스 암스"], "to": "솔라리스 암즈", "why": "most rows of the table"}
+{"en": "Solaris Council", "from": ["솔라리스 의회"], "to": "솔라리스 평의회", "why": "most rows of the table"}
+{"en": "Somerset", "from": ["소머셋"], "to": "서머셋", "why": "most rows of the table"}
+{"en": "Stanz", "from": ["스탠츠"], "to": "스탠즈", "why": "most rows of the table"}
+{"en": "Taggart", "from": ["타가트"], "to": "태거트", "why": "most rows of the table"}
+{"en": "Tengwan", "from": ["텐완"], "to": "텡완", "why": "most rows of the table"}
+{"en": "Trade Federation", "from": ["무역 연합"], "to": "무역 연맹", "why": "most rows of the table"}
+{"en": "Tyrell.s Terrors", "from": ["테러스"], "to": "테러즈", "why": "most rows of the table"}
+{"en": "Vestallas", "from": ["베스탈라스"], "to": "베스타라스", "why": "most rows of the table"}
+{"en": "Vulpes", "from": ["불페스"], "to": "벌페스", "why": "most rows of the table"}
+{"en": "Waco", "from": ["워코"], "to": "와코", "why": "most rows of the table"}
+{"en": "Wayne Dyr", "from": ["웨인 디르"], "to": "웨인 다이어", "why": "most rows of the table"}
+{"en": "Wilhelm", "from": ["윌헬름"], "to": "빌헬름", "why": "most rows of the table"}
+{"en": "Rachel", "from": ["레이철"], "to": "레이첼", "why": "the name row of the game"}
+{"en": "Jeanette", "from": ["자넷"], "to": "자네트", "why": "the name row of the game"}
+{"en": "Calloway", "from": ["칼로웨이"], "to": "캘러웨이", "why": "the name row of the game"}
+{"en": "Benjamin", "from": ["벤자민"], "to": "벤저민", "why": "the name row of the game"}
+{"en": "Thunderbolt", "from": ["선더볼트"], "to": "썬더볼트", "why": "the name row of the game"}
+{"en": "Enforcer", "from": ["인포서"], "to": "엔포서", "why": "most rows of the table"}
+{"en": "Light Autocannon", "from": ["라이트 오토캐논"], "to": "경량 오토캐논", "why": "the name row of the game"}
+{"en": "MechWarrior Academy", "from": ["멕워리어 사관학교"], "to": "멕워리어 아카데미", "why": "the name row of the game"}
+{"en": "Draconis March", "from": ["드라코니스 마치"], "to": "드라코니스 변경주", "why": "most rows of the table"}
+{"en": "Tyra", "from": ["티라"], "to": "타이라", "why": "most rows of the table"}
+{"en": "Tamar Pact", "from": ["타마르 조약"], "to": "타마르 협약", "why": "most rows of the table"}
+{"en": "[Dd]ata [Pp]acket", "from": ["데이터 팩"], "to": "데이터 패킷", "why": "most rows of the table"}
+{"en": "Rasalhague Regulars", "from": ["라살하그 정규연대"], "to": "라살하그 정규군", "why": "most rows of the table"}
+{"en": "[Aa]ctive [Hh]angar", "from": ["운용 격납고"], "to": "활성 격납고", "why": "the name on the screen"}
+{"en": "Turret", "from": ["터렛"], "to": "포탑", "why": "most rows of the table"}
+{"en": "Tai-?[Ss]hu", "from": ["타이슈", "타이-슈"], "to": "태수", "why": "the name row of the game"}
+{"en": "Sensitivity", "from": ["감도"], "to": "민감도", "why": "most rows of the table"}
