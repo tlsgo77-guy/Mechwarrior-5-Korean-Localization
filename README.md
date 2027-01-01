@@ -24,13 +24,16 @@ powershell -ExecutionPolicy Bypass -File .\install.ps1     # 빌드 + 설치
 바탕 화면의 **MechWarrior 5 한국어 런처**를 열어 언어를 고르고 [게임 시작].
 제거는 `uninstall.ps1`. 자세한 내용은 [docs/사용법.md](docs/사용법.md).
 
+**업데이트**: 런처의 [업데이트 확인]을 누르면 새 릴리스가 있는지 확인하고, 있으면 한글 모드(번역표와 글꼴)만 내려받아 바꿉니다.
+런처는 이 버튼을 누를 때만 인터넷(GitHub)에 접속합니다. 1.0.x에는 이 버튼이 없으므로 1.1.0 이상을 한 번 설치해야 합니다.
+
 소스에서 빌드할 때 필요한 것: Windows, Python 3 (번역표·pak 빌드), .NET Framework 4 (런처 컴파일; Windows에 들어 있음).
 
 ## 무엇이 들어 있나
 
 | 경로 | 내용 |
 |---|---|
-| `launcher/` | 언어 선택 런처(C# WinForms). 한국어면 모드를 켜고, 다른 언어면 끄고, 게임 언어 설정을 맞춘 뒤 Steam으로 게임을 시작 |
+| `launcher/` | 언어 선택 런처(C# WinForms). 한국어면 모드를 켜고, 다른 언어면 끄고, 게임 언어 설정을 맞춘 뒤 Steam으로 게임을 시작. [업데이트 확인]으로 새 릴리스의 한글 모드를 받아 바꿈 |
 | `install.ps1`, `uninstall.ps1`, `install-common.ps1` | 설치·제거. `-DryRun` 지원. 게임 원본 파일은 바꾸지 않음 |
 | `build.ps1` | 번역표·pak 빌드(`build/`)와 런처 컴파일(`bin/`) |
 | `tools/build_mod.py` | 설치된 게임의 영어 번역표를 읽어 그 판에 맞는 한글 번역표와 모드 pak을 만듦 |

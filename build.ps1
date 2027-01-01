@@ -27,6 +27,7 @@ Write-Host 'Building MW5KRLauncher.exe ...'
     "/out:$(Join-Path $bin 'MW5KRLauncher.exe')" `
     "/win32manifest:$(Join-Path $root 'launcher\app.manifest')" `
     /r:System.dll /r:System.Drawing.dll /r:System.Windows.Forms.dll /r:System.Core.dll `
+    /r:System.IO.Compression.dll /r:System.IO.Compression.FileSystem.dll /r:System.Web.Extensions.dll `
     (Join-Path $root 'launcher\Launcher.cs')
 if ($LASTEXITCODE -ne 0) { throw 'Launcher build failed' }
 Write-Host "Done: $bin, $(Join-Path $root 'build\MW5KR')"
