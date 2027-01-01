@@ -80,3 +80,40 @@
 {"en": "Magistracy", "from": ["치안령군"], "to": "행정구군", "why": "as the row above"}
 {"en": "Magistracy", "from": ["치안령의 이권"], "to": "행정구의 이권", "why": "as the row above"}
 {"en": "\\bNik\\b", "from": ["닉"], "to": "니크", "start": true, "why": "chosen by the owner on 2027-01-01: as the company name 니크의 카발리어스"}
+{"en": "Star Colonel", "from": ["성대령"], "to": "스타 커널", "why": "chosen by the owner on 2027-01-01: Clan ranks and units as in the MW5 Clans translation"}
+{"en": "Star Captain", "from": ["성대위"], "to": "스타 캡틴", "why": "chosen by the owner on 2027-01-01: Clan ranks and units as in the MW5 Clans translation"}
+{"en": "Star Commander", "from": ["성지휘관"], "to": "스타 커맨더", "why": "chosen by the owner on 2027-01-01: Clan ranks and units as in the MW5 Clans translation"}
+{"en": "Galaxy Commander", "from": ["은하사령관"], "to": "갤럭시 커맨더", "why": "chosen by the owner on 2027-01-01: Clan ranks and units as in the MW5 Clans translation"}
+{"en": "Delta Galaxy", "from": ["델타 은하"], "to": "델타 갤럭시", "why": "chosen by the owner on 2027-01-01: Clan ranks and units as in the MW5 Clans translation"}
+{"en": "Sigma Galaxy", "from": ["시그마 은하단"], "to": "시그마 갤럭시", "why": "chosen by the owner on 2027-01-01: Clan ranks and units as in the MW5 Clans translation"}
+{"en": "Mech Galaxy", "from": ["메크 은하"], "to": "메크 갤럭시", "why": "chosen by the owner on 2027-01-01: Clan ranks and units as in the MW5 Clans translation"}
+{"en": "front-?line galaxies", "from": ["은하단", "은하"], "to": "갤럭시", "why": "chosen by the owner on 2027-01-01: Clan ranks and units as in the MW5 Clans translation"}
+{"en": "touman", "from": ["투먼"], "to": "투만", "why": "most rows of the table"}
+{"en": "Star of Rage", "from": ["분노의 성대"], "to": "분노의 스타", "why": "chosen by the owner on 2027-01-01: Clan ranks and units as in the MW5 Clans translation"}
+{"en": "Trinar", "from": ["삼중성대"], "to": "트라이너리", "why": "chosen by the owner on 2027-01-01: Clan ranks and units as in the MW5 Clans translation"}
+{"en": "Ghost Bear Star", "from": ["한 성대"], "to": "한 스타", "why": "chosen by the owner on 2027-01-01: Clan ranks and units as in the MW5 Clans translation"}
+{"en": "Star mates", "from": ["동료 성대"], "to": "스타 동료", "why": "chosen by the owner on 2027-01-01: Clan ranks and units as in the MW5 Clans translation"}
+{"en": "Demi-Precentor", "from": ["데미-프리센터"], "to": "부선창자", "why": "chosen by the owner on 2027-01-01: Precentor is 선창자 as in Precentor Martial (군사 선창자) and in the MW5 Clans translation"}
+{"en": "Precentor", "from": ["프리센터"], "to": "선창자", "why": "chosen by the owner on 2027-01-01: Precentor is 선창자 as in Precentor Martial (군사 선창자) and in the MW5 Clans translation"}
+{"en": "Precentor Martial", "from": ["군사 총감"], "to": "군사 선창자", "why": "most rows of the table"}
+{"en": "Adept", "from": ["아뎁트"], "to": "어뎁트", "why": "as in the MW5 Clans translation, which has many more rows with this name"}
+{"en": "bloodname", "from": ["혈통명", "블러드네임"], "to": "혈연성", "why": "as in the MW5 Clans translation, which has many more rows with this name"}
+{"en": "Warden philosophy", "from": ["감시자파", "워든"], "to": "감시파", "why": "as in the MW5 Clans translation, which has many more rows with this name"}
+{"en": "warden Wolves", "from": ["수호파"], "to": "감시파", "why": "as in the MW5 Clans translation, which has many more rows with this name"}
+{"en": "batchall", "from": ["배첼"], "to": "배챌", "why": "most rows of the table"}
+{"en": "Keshik", "from": ["케시크"], "to": "케식", "why": "as in the MW5 Clans translation, which has many more rows with this name"}
+{"en": "Ebon Jaguar", "from": ["에본 재규어"], "to": "에번 재규어", "why": "as in the MW5 Clans translation, which has many more rows with this name"}
+{"en": "Phelan", "from": ["펠런"], "to": "펠란", "why": "as in the MW5 Clans translation, which has many more rows with this name"}
+{"en": "Night Gyr", "from": ["나이트 가이어", "나이트자일"], "to": "나이트 자일", "why": "as in the MW5 Clans translation, which has many more rows with this name"}
+{"en": "Kit Fox", "from": ["킷 폭스"], "to": "키트 폭스", "why": "as in the MW5 Clans translation, which has many more rows with this name"}
+{"en": "Summoner", "from": ["서모너"], "to": "서머너", "why": "as in the MW5 Clans translation, which has many more rows with this name"}
+{"en": "Shadow ?(Hawk|Cat)", "from": ["쉐도우"], "to": "섀도우", "why": "as in the MW5 Clans translation, which has many more rows with this name"}
+{"en": "Cauldron", "from": ["콜드론 본"], "to": "콜드런 본", "why": "most rows of the table"}
+{"en": "Sharilar", "from": ["샤릴라르"], "to": "샤릴라", "why": "most rows of the table"}
+{"en": "McKinnon", "from": ["매키넌"], "to": "맥키넌", "why": "most rows of the table"}
+{"en": "Takeda", "from": ["타케다"], "to": "다케다", "why": "most rows of the table"}
+{"en": "Silvan", "from": ["실번"], "to": "실반", "why": "most rows of the table"}
+{"en": "Freeman", "from": ["프리맨"], "to": "프리먼", "why": "most rows of the table"}
+{"en": "UrbanMech", "from": ["어번메크"], "to": "어반메크", "why": "most rows of the table"}
+{"en": "Centurion", "from": ["센추리온"], "to": "센츄리온", "why": "most rows of the table"}
+{"en": "Amphigean", "from": ["암피지안"], "to": "암피지언", "why": "most rows of the table (the unit name; planet names are not touched)"}
